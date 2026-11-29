@@ -8,7 +8,7 @@
  "Amazon": {
   "fetched": 766,
   "kept": 36,
-  "seconds": 12.4,
+  "seconds": 12.1,
   "status": "ok"
  },
  "Anthropic": {
@@ -20,13 +20,13 @@
  "Apple": {
   "fetched": 180,
   "kept": 24,
-  "seconds": 5.3,
+  "seconds": 5.2,
   "status": "ok"
  },
  "Bloomberg": {
   "fetched": 182,
   "kept": 0,
-  "seconds": 30.9,
+  "seconds": 27.8,
   "status": "ok"
  },
  "Citadel": {
@@ -44,7 +44,7 @@
   "status": "ok"
  },
  "Coinbase": {
-  "fetched": 256,
+  "fetched": 257,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
@@ -62,11 +62,11 @@
  "Da Vinci": {
   "fetched": 14,
   "kept": 1,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Databricks": {
-  "fetched": 888,
+  "fetched": 889,
   "kept": 5,
   "seconds": 0.1,
   "status": "ok"
@@ -96,13 +96,13 @@
  "GSA Capital": {
   "fetched": 11,
   "kept": 1,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Google": {
   "fetched": 61,
   "kept": 8,
-  "seconds": 3.1,
+  "seconds": 3.0,
   "status": "ok"
  },
  "Hudson River Trading": {
@@ -120,7 +120,7 @@
  "Jane Street": {
   "fetched": 219,
   "kept": 11,
-  "seconds": 0.3,
+  "seconds": 0.2,
   "status": "ok"
  },
  "Jump Trading": {
@@ -138,21 +138,21 @@
   "status": "not_covered"
  },
  "Meta": {
-  "fetched": 623,
+  "fetched": 622,
   "kept": 23,
-  "seconds": 1.1,
+  "seconds": 1.6,
   "status": "ok"
  },
  "Microsoft": {
   "fetched": 146,
   "kept": 9,
-  "seconds": 21.5,
+  "seconds": 21.3,
   "status": "ok"
  },
  "Millennium": {
   "fetched": 246,
   "kept": 0,
-  "seconds": 21.3,
+  "seconds": 20.8,
   "status": "ok"
  },
  "NVIDIA": {
@@ -174,7 +174,7 @@
  "Optiver": {
   "fetched": 148,
   "kept": 3,
-  "seconds": 6.0,
+  "seconds": 6.5,
   "status": "ok"
  },
  "Palantir": {
@@ -216,7 +216,7 @@
  "Spotify": {
   "fetched": 98,
   "kept": 0,
-  "seconds": 1.5,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Squarepoint Capital": {
@@ -242,7 +242,7 @@
  "Tower Research Capital": {
   "fetched": 94,
   "kept": 3,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Two Sigma": {
@@ -254,7 +254,7 @@
   "status": "not_covered"
  },
  "Waymo": {
-  "fetched": 354,
+  "fetched": 353,
   "kept": 2,
   "seconds": 0.1,
   "status": "ok"
@@ -262,7 +262,7 @@
  "XTX Markets": {
   "fetched": 7,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  }
 }
