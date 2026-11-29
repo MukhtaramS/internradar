@@ -8,13 +8,13 @@
  "Amazon": {
   "fetched": 766,
   "kept": 36,
-  "seconds": 12.4,
+  "seconds": 13.8,
   "status": "ok"
  },
  "Anthropic": {
   "fetched": 634,
   "kept": 0,
-  "seconds": 0.3,
+  "seconds": 0.2,
   "status": "ok"
  },
  "Apple": {
@@ -26,7 +26,7 @@
  "Bloomberg": {
   "fetched": 182,
   "kept": 0,
-  "seconds": 28.3,
+  "seconds": 28.8,
   "status": "ok"
  },
  "Citadel": {
@@ -102,7 +102,7 @@
  "Google": {
   "fetched": 61,
   "kept": 8,
-  "seconds": 3.0,
+  "seconds": 3.2,
   "status": "ok"
  },
  "Hudson River Trading": {
@@ -120,7 +120,7 @@
  "Jane Street": {
   "fetched": 219,
   "kept": 11,
-  "seconds": 0.3,
+  "seconds": 0.4,
   "status": "ok"
  },
  "Jump Trading": {
@@ -140,19 +140,19 @@
  "Meta": {
   "fetched": 622,
   "kept": 23,
-  "seconds": 1.3,
+  "seconds": 5.1,
   "status": "ok"
  },
  "Microsoft": {
   "fetched": 146,
   "kept": 9,
-  "seconds": 21.8,
+  "seconds": 25.7,
   "status": "ok"
  },
  "Millennium": {
-  "fetched": 246,
+  "fetched": 245,
   "kept": 0,
-  "seconds": 21.5,
+  "seconds": 21.9,
   "status": "ok"
  },
  "NVIDIA": {
@@ -162,11 +162,11 @@
  "Netflix": {
   "fetched": 5,
   "kept": 0,
-  "seconds": 0.8,
+  "seconds": 0.3,
   "status": "ok"
  },
  "OpenAI": {
-  "fetched": 876,
+  "fetched": 877,
   "kept": 0,
   "seconds": 0.5,
   "status": "ok"
@@ -174,13 +174,13 @@
  "Optiver": {
   "fetched": 148,
   "kept": 3,
-  "seconds": 6.6,
+  "seconds": 6.7,
   "status": "ok"
  },
  "Palantir": {
   "fetched": 305,
   "kept": 6,
-  "seconds": 0.9,
+  "seconds": 0.6,
   "status": "ok"
  },
  "Perplexity AI": {
@@ -216,7 +216,7 @@
  "Spotify": {
   "fetched": 98,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 5.9,
   "status": "ok"
  },
  "Squarepoint Capital": {
