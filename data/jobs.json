@@ -6177,6 +6177,33 @@
    "uid": "qube-research-technologies:8926633002",
    "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002"
   },
+  "qube-research-technologies:8964939002": {
+   "active": true,
+   "category": "quant",
+   "cities": [
+    "London"
+   ],
+   "code": "J249",
+   "company": "Qube Research & Technologies",
+   "countries": [
+    "GB"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-11-30",
+   "kind": "Placement",
+   "last_seen": "2026-11-30",
+   "locations": [
+    "London"
+   ],
+   "posted": "2026-11-30",
+   "remote": false,
+   "role": "Infrastructure",
+   "season": "2027",
+   "title": "2027 – Placement Year Internship, Networks Site Reliability Engineer",
+   "uid": "qube-research-technologies:8964939002",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002"
+  },
   "scale-ai:4730846005": {
    "active": false,
    "category": "faang_plus",
@@ -6922,6 +6949,6 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8265868"
   }
  },
- "next_code": 249,
- "updated_at": "2026-11-30T00:46:26Z"
+ "next_code": 250,
+ "updated_at": "2026-11-30T10:34:47Z"
 }
