@@ -1097,6 +1097,56 @@
    "uid": "amazon:10609138",
    "url": "https://www.amazon.jobs/en/jobs/10609138/business-intelligence-intern-luxembourg"
   },
+  "amazon:10615251": {
+   "active": true,
+   "category": "faang",
+   "cities": [],
+   "code": "J250",
+   "company": "Amazon",
+   "countries": [
+    "DE"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-11-30",
+   "kind": "Internship",
+   "last_seen": "2026-11-30",
+   "locations": [
+    "Achim, DEU"
+   ],
+   "posted": "2026-11-26",
+   "remote": false,
+   "role": "Security",
+   "season": null,
+   "title": "Security & Loss Prevention Intern",
+   "uid": "amazon:10615251",
+   "url": "https://www.amazon.jobs/en/jobs/10615251/security-loss-prevention-intern"
+  },
+  "amazon:10615252": {
+   "active": true,
+   "category": "faang",
+   "cities": [],
+   "code": "J251",
+   "company": "Amazon",
+   "countries": [
+    "DE"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-11-30",
+   "kind": "Internship",
+   "last_seen": "2026-11-30",
+   "locations": [
+    "Winsen (luhe), DEU"
+   ],
+   "posted": "2026-11-26",
+   "remote": false,
+   "role": "Security",
+   "season": null,
+   "title": "Security & Loss Prevention Intern",
+   "uid": "amazon:10615252",
+   "url": "https://www.amazon.jobs/en/jobs/10615252/security-loss-prevention-intern"
+  },
   "amazon:10615428": {
    "active": true,
    "category": "faang",
@@ -2418,6 +2468,33 @@
    "uid": "apple:200695289",
    "url": "https://jobs.apple.com/en-us/details/200695289/cellular-rf-receiver-system-engineer-intern"
   },
+  "apple:200695425": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Copenhagen"
+   ],
+   "code": "J252",
+   "company": "Apple",
+   "countries": [
+    "DK"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-11-30",
+   "kind": "Internship",
+   "last_seen": "2026-11-30",
+   "locations": [
+    "Copenhagen, Denmark"
+   ],
+   "posted": "2026-11-30",
+   "remote": false,
+   "role": "Software",
+   "season": null,
+   "title": "Software Engineering Intern, Creativity Apps - Copenhagen, Denmark",
+   "uid": "apple:200695425",
+   "url": "https://jobs.apple.com/en-us/details/200695425/software-engineering-intern-creativity-apps-copenhagen-denmark"
+  },
   "apple:200695667": {
    "active": false,
    "category": "faang",
@@ -2446,6 +2523,33 @@
    "uid": "apple:200695667",
    "url": "https://jobs.apple.com/en-us/details/200695667/software-engineering-intern-apple-services-dublin-ireland"
   },
+  "apple:200696753": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "London"
+   ],
+   "code": "J253",
+   "company": "Apple",
+   "countries": [
+    "GB"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-11-30",
+   "kind": "Internship",
+   "last_seen": "2026-11-30",
+   "locations": [
+    "London, United Kingdom"
+   ],
+   "posted": "2026-11-27",
+   "remote": false,
+   "role": "Mobile",
+   "season": null,
+   "title": "iOS Software Engineering Intern, Wallet & Apple Pay - London, UK",
+   "uid": "apple:200696753",
+   "url": "https://jobs.apple.com/en-us/details/200696753/ios-software-engineering-intern-wallet-apple-pay-london-uk"
+  },
   "apple:200696800": {
    "active": true,
    "category": "faang",
@@ -2472,6 +2576,87 @@
    "title": "Internship - Agentic Data Generation for High-Fidelity Personal Data, Global Siri",
    "uid": "apple:200696800",
    "url": "https://jobs.apple.com/en-us/details/200696800/internship-agentic-data-generation-for-high-fidelity-personal-data-global-siri"
+  },
+  "apple:200697019": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Paris"
+   ],
+   "code": "J254",
+   "company": "Apple",
+   "countries": [
+    "FR"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-11-30",
+   "kind": "Internship",
+   "last_seen": "2026-11-30",
+   "locations": [
+    "Paris, France"
+   ],
+   "posted": "2026-11-30",
+   "remote": false,
+   "role": "AI/ML",
+   "season": null,
+   "title": "Internship - Machine Learning Research",
+   "uid": "apple:200697019",
+   "url": "https://jobs.apple.com/en-us/details/200697019/internship-machine-learning-research"
+  },
+  "apple:200697022": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Paris"
+   ],
+   "code": "J255",
+   "company": "Apple",
+   "countries": [
+    "FR"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-11-30",
+   "kind": "Internship",
+   "last_seen": "2026-11-30",
+   "locations": [
+    "Paris, France"
+   ],
+   "posted": "2026-11-30",
+   "remote": false,
+   "role": "AI/ML",
+   "season": null,
+   "title": "Internship - Machine Learning Research",
+   "uid": "apple:200697022",
+   "url": "https://jobs.apple.com/en-us/details/200697022/internship-machine-learning-research"
+  },
+  "apple:200697040": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Munich"
+   ],
+   "code": "J256",
+   "company": "Apple",
+   "countries": [
+    "DE"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-11-30",
+   "kind": "Internship",
+   "last_seen": "2026-11-30",
+   "locations": [
+    "Munich, Germany"
+   ],
+   "posted": "2026-11-30",
+   "remote": false,
+   "role": "Hardware",
+   "season": null,
+   "title": "Internship - Cellular RF Transmitter Systems Engineering",
+   "uid": "apple:200697040",
+   "url": "https://jobs.apple.com/en-us/details/200697040/internship-cellular-rf-transmitter-systems-engineering"
   },
   "da-vinci:4196845101": {
    "active": true,
@@ -4069,11 +4254,13 @@
    "active": true,
    "category": "faang",
    "cities": [
-    "London"
+    "London",
+    "Zurich"
    ],
    "code": "J242",
    "company": "Meta",
    "countries": [
+    "CH",
     "GB"
    ],
    "degrees": [
@@ -4084,7 +4271,8 @@
    "kind": "Internship",
    "last_seen": "2026-11-30",
    "locations": [
-    "London, UK"
+    "London, UK",
+    "Zurich, Switzerland"
    ],
    "posted": null,
    "remote": false,
@@ -5147,6 +5335,36 @@
    "title": "Cambridge Research Intern - Distributed AI systems for agentic workflows",
    "uid": "microsoft:1970393557106762",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557106762"
+  },
+  "microsoft:1970393557106763": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Berlin",
+    "Cambridge"
+   ],
+   "code": "J257",
+   "company": "Microsoft",
+   "countries": [
+    "DE",
+    "GB"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-11-30",
+   "kind": "Internship",
+   "last_seen": "2026-11-30",
+   "locations": [
+    "Germany, Berlin, Berlin",
+    "United Kingdom, Cambridgeshire, Cambridge"
+   ],
+   "posted": "2026-11-30",
+   "remote": false,
+   "role": "AI/ML",
+   "season": null,
+   "title": "AI for Science Internship - AI for biomolecular modelling and simulation",
+   "uid": "microsoft:1970393557106763",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557106763"
   },
   "nvidia:JR2024606": {
    "active": true,
@@ -6949,6 +7167,6 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8265868"
   }
  },
- "next_code": 250,
- "updated_at": "2026-11-30T10:34:47Z"
+ "next_code": 258,
+ "updated_at": "2026-11-30T23:41:30Z"
 }
