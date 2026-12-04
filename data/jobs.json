@@ -2121,11 +2121,12 @@
    "url": "https://jobs.apple.com/en-us/details/200692868/ai-research-intern-foundation-models-multimodal-intelligence"
   },
   "apple:200692892": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Copenhagen"
    ],
+   "closed": "2026-12-04",
    "code": "J63",
    "company": "Apple",
    "countries": [
@@ -2799,6 +2800,33 @@
    "title": "Intern - Adaptive Modeling Speech",
    "uid": "apple:200697450",
    "url": "https://jobs.apple.com/en-us/details/200697450/intern-adaptive-modeling-speech"
+  },
+  "apple:200697956": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Barcelona"
+   ],
+   "code": "J264",
+   "company": "Apple",
+   "countries": [
+    "ES"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-04",
+   "kind": "Internship",
+   "last_seen": "2026-12-04",
+   "locations": [
+    "Barcelona, Spain"
+   ],
+   "posted": "2026-12-04",
+   "remote": false,
+   "role": "AI/ML",
+   "season": null,
+   "title": "Internship -  Machine Learning Research (recurrent models | generative models |  interpretability)",
+   "uid": "apple:200697956",
+   "url": "https://jobs.apple.com/en-us/details/200697956/internship-machine-learning-research-recurrent-models-generative-models-interpretability"
   },
   "da-vinci:4196845101": {
    "active": true,
@@ -7342,6 +7370,6 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8265868"
   }
  },
- "next_code": 264,
- "updated_at": "2026-12-04T08:43:23Z"
+ "next_code": 265,
+ "updated_at": "2026-12-04T17:28:38Z"
 }
