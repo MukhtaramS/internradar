@@ -1,32 +1,32 @@
 {
  "Airbnb": {
-  "fetched": 191,
+  "fetched": 192,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Amazon": {
-  "fetched": 784,
+  "fetched": 787,
   "kept": 36,
-  "seconds": 12.2,
+  "seconds": 11.9,
   "status": "ok"
  },
  "Anthropic": {
-  "fetched": 666,
+  "fetched": 674,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
  },
  "Apple": {
-  "fetched": 184,
-  "kept": 31,
-  "seconds": 6.1,
+  "fetched": 186,
+  "kept": 32,
+  "seconds": 5.9,
   "status": "ok"
  },
  "Bloomberg": {
-  "fetched": 171,
+  "fetched": 169,
   "kept": 0,
-  "seconds": 28.2,
+  "seconds": 27.5,
   "status": "ok"
  },
  "Citadel": {
@@ -44,9 +44,9 @@
   "status": "ok"
  },
  "Coinbase": {
-  "fetched": 259,
+  "fetched": 258,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "D. E. Shaw": {
@@ -54,25 +54,25 @@
   "status": "not_covered"
  },
  "DRW": {
-  "fetched": 148,
+  "fetched": 149,
   "kept": 4,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Da Vinci": {
   "fetched": 14,
   "kept": 1,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Databricks": {
-  "fetched": 846,
+  "fetched": 838,
   "kept": 5,
   "seconds": 0.1,
   "status": "ok"
  },
  "Datadog": {
-  "fetched": 391,
+  "fetched": 388,
   "kept": 3,
   "seconds": 0.1,
   "status": "ok"
@@ -80,13 +80,13 @@
  "Figma": {
   "fetched": 132,
   "kept": 1,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Flow Traders": {
   "fetched": 45,
   "kept": 1,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "G-Research": {
@@ -96,7 +96,7 @@
  "GSA Capital": {
   "fetched": 10,
   "kept": 1,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Google": {
@@ -108,25 +108,25 @@
  "Hudson River Trading": {
   "fetched": 86,
   "kept": 4,
-  "seconds": 0.2,
+  "seconds": 0.0,
   "status": "ok"
  },
  "IMC": {
-  "fetched": 142,
-  "kept": 4,
-  "seconds": 0.1,
+  "fetched": 140,
+  "kept": 2,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Jane Street": {
   "fetched": 223,
   "kept": 11,
-  "seconds": 0.4,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Jump Trading": {
-  "fetched": 80,
+  "fetched": 77,
   "kept": 4,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Marshall Wace": {
@@ -138,21 +138,21 @@
   "status": "not_covered"
  },
  "Meta": {
-  "fetched": 630,
+  "fetched": 628,
   "kept": 24,
-  "seconds": 1.5,
+  "seconds": 0.9,
   "status": "ok"
  },
  "Microsoft": {
-  "fetched": 141,
+  "fetched": 144,
   "kept": 8,
-  "seconds": 20.9,
+  "seconds": 22.3,
   "status": "ok"
  },
  "Millennium": {
-  "fetched": 260,
+  "fetched": 263,
   "kept": 0,
-  "seconds": 19.1,
+  "seconds": 23.4,
   "status": "ok"
  },
  "NVIDIA": {
@@ -160,31 +160,31 @@
   "status": "failed"
  },
  "Netflix": {
-  "fetched": 6,
+  "fetched": 5,
   "kept": 0,
-  "seconds": 0.3,
+  "seconds": 0.2,
   "status": "ok"
  },
  "OpenAI": {
-  "fetched": 883,
+  "fetched": 884,
   "kept": 0,
-  "seconds": 0.6,
+  "seconds": 0.5,
   "status": "ok"
  },
  "Optiver": {
-  "fetched": 145,
-  "kept": 3,
-  "seconds": 7.2,
+  "fetched": 142,
+  "kept": 2,
+  "seconds": 5.1,
   "status": "ok"
  },
  "Palantir": {
   "fetched": 302,
   "kept": 6,
-  "seconds": 0.4,
+  "seconds": 18.0,
   "status": "ok"
  },
  "Perplexity AI": {
-  "fetched": 143,
+  "fetched": 142,
   "kept": 3,
   "seconds": 0.1,
   "status": "ok"
@@ -192,41 +192,41 @@
  "Qube Research & Technologies": {
   "fetched": 210,
   "kept": 6,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "SIG": {
-  "fetched": 53,
+  "fetched": 52,
   "kept": 8,
-  "seconds": 0.5,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Scale AI": {
-  "fetched": 160,
+  "fetched": 159,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Snowflake": {
   "fetched": 15,
   "kept": 5,
-  "seconds": 0.3,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Spotify": {
-  "fetched": 110,
+  "fetched": 107,
   "kept": 3,
-  "seconds": 0.1,
+  "seconds": 0.9,
   "status": "ok"
  },
  "Squarepoint Capital": {
   "fetched": 87,
   "kept": 2,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Stripe": {
-  "fetched": 750,
+  "fetched": 746,
   "kept": 3,
   "seconds": 0.1,
   "status": "ok"
@@ -242,7 +242,7 @@
  "Tower Research Capital": {
   "fetched": 90,
   "kept": 2,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Two Sigma": {
@@ -260,9 +260,9 @@
   "status": "ok"
  },
  "XTX Markets": {
-  "fetched": 7,
+  "fetched": 8,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  }
 }

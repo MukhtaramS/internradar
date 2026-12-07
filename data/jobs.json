@@ -1680,12 +1680,11 @@
    "url": "https://jobs.apple.com/en-us/details/200687727/pmu-digital-design-verification-intern-m-f-d"
   },
   "apple:200688136": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "Munich"
    ],
-   "closed": "2026-11-12",
    "code": "J49",
    "company": "Apple",
    "countries": [
@@ -1695,11 +1694,11 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-11-12",
+   "last_seen": "2026-12-07",
    "locations": [
     "Munich, Germany"
    ],
-   "posted": "2026-10-12",
+   "posted": "2026-12-07",
    "remote": false,
    "role": "Hardware",
    "season": null,
@@ -2228,11 +2227,12 @@
    "url": "https://jobs.apple.com/en-us/details/200693660/cellular-baseband-security-research-intern"
   },
   "apple:200693685": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Lausanne"
    ],
+   "closed": "2026-12-07",
    "code": "J65",
    "company": "Apple",
    "countries": [
@@ -2528,11 +2528,12 @@
    "url": "https://jobs.apple.com/en-us/details/200695289/cellular-rf-receiver-system-engineer-intern"
   },
   "apple:200695425": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Copenhagen"
    ],
+   "closed": "2026-12-07",
    "code": "J252",
    "company": "Apple",
    "countries": [
@@ -2774,6 +2775,33 @@
    "uid": "apple:200697050",
    "url": "https://jobs.apple.com/en-us/details/200697050/machine-learning-research-intern-phd-science-of-training-cambridge-uk"
   },
+  "apple:200697249": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "London"
+   ],
+   "code": "J268",
+   "company": "Apple",
+   "countries": [
+    "GB"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-07",
+   "kind": "Internship",
+   "last_seen": "2026-12-07",
+   "locations": [
+    "London, United Kingdom"
+   ],
+   "posted": "2026-12-07",
+   "remote": false,
+   "role": "Infrastructure",
+   "season": null,
+   "title": "Internship - Character Animation with Neural Networks",
+   "uid": "apple:200697249",
+   "url": "https://jobs.apple.com/en-us/details/200697249/internship-character-animation-with-neural-networks"
+  },
   "apple:200697450": {
    "active": true,
    "category": "faang",
@@ -2827,6 +2855,33 @@
    "title": "Internship -  Machine Learning Research (recurrent models | generative models |  interpretability)",
    "uid": "apple:200697956",
    "url": "https://jobs.apple.com/en-us/details/200697956/internship-machine-learning-research-recurrent-models-generative-models-interpretability"
+  },
+  "apple:200698078": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "London"
+   ],
+   "code": "J269",
+   "company": "Apple",
+   "countries": [
+    "GB"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-07",
+   "kind": "Internship",
+   "last_seen": "2026-12-07",
+   "locations": [
+    "London, United Kingdom"
+   ],
+   "posted": "2026-12-07",
+   "remote": false,
+   "role": "AI/ML",
+   "season": null,
+   "title": "Internship - Applied Machine Learning - Developer Publications Intelligence",
+   "uid": "apple:200698078",
+   "url": "https://jobs.apple.com/en-us/details/200698078/internship-applied-machine-learning-developer-publications-intelligence"
   },
   "da-vinci:4196845101": {
    "active": true,
@@ -3868,11 +3923,12 @@
    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4912874101"
   },
   "imc:4936262101": {
-   "active": true,
+   "active": false,
    "category": "quant",
    "cities": [
     "Amsterdam"
    ],
+   "closed": "2026-12-07",
    "code": "J102",
    "company": "IMC",
    "countries": [
@@ -3895,11 +3951,12 @@
    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4936262101"
   },
   "imc:4939846101": {
-   "active": true,
+   "active": false,
    "category": "quant",
    "cities": [
     "Amsterdam"
    ],
+   "closed": "2026-12-07",
    "code": "J103",
    "company": "IMC",
    "countries": [
@@ -6107,11 +6164,12 @@
    "url": "https://www.optiver.com/join-us/jobs/technology/amsterdam/fpga-internship-2027-start/"
   },
   "optiver:quantitative-research-internship-2027-start": {
-   "active": true,
+   "active": false,
    "category": "quant",
    "cities": [
     "Amsterdam"
    ],
+   "closed": "2026-12-07",
    "code": "J164",
    "company": "Optiver",
    "countries": [
@@ -7458,6 +7516,6 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8265868"
   }
  },
- "next_code": 268,
- "updated_at": "2026-12-07T03:48:49Z"
+ "next_code": 270,
+ "updated_at": "2026-12-07T16:12:47Z"
 }
