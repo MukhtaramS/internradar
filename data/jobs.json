@@ -110,11 +110,12 @@
    "url": "https://www.amazon.jobs/en/jobs/10554586/2027-software-dev-engineer-intern-united-kingdom"
   },
   "amazon:10554652": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Iasi"
    ],
+   "closed": "2026-12-08",
    "code": "J3",
    "company": "Amazon",
    "countries": [
@@ -1176,6 +1177,60 @@
    "uid": "amazon:10615428",
    "url": "https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2"
   },
+  "amazon:10623038": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Zurich"
+   ],
+   "code": "J270",
+   "company": "Amazon",
+   "countries": [
+    "CH"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-08",
+   "kind": "Internship",
+   "last_seen": "2026-12-08",
+   "locations": [
+    "Zurich, CHE"
+   ],
+   "posted": "2026-12-08",
+   "remote": false,
+   "role": "Hardware",
+   "season": null,
+   "title": "Hardware Development Intern, RIVR",
+   "uid": "amazon:10623038",
+   "url": "https://www.amazon.jobs/en/jobs/10623038/hardware-development-intern-rivr"
+  },
+  "amazon:10623039": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Zurich"
+   ],
+   "code": "J271",
+   "company": "Amazon",
+   "countries": [
+    "CH"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-08",
+   "kind": "Internship",
+   "last_seen": "2026-12-08",
+   "locations": [
+    "Zurich, CHE"
+   ],
+   "posted": "2026-12-08",
+   "remote": false,
+   "role": "Hardware",
+   "season": null,
+   "title": "Hardware Development Intern, RIVR",
+   "uid": "amazon:10623039",
+   "url": "https://www.amazon.jobs/en/jobs/10623039/hardware-development-intern-rivr"
+  },
   "amazon:3130528": {
    "active": false,
    "category": "faang",
@@ -1983,11 +2038,12 @@
    "url": "https://jobs.apple.com/en-us/details/200691892/intern-site-reliability-engineer-icloud"
   },
   "apple:200692236": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Aachen"
    ],
+   "closed": "2026-12-08",
    "code": "J59",
    "company": "Apple",
    "countries": [
@@ -6901,12 +6957,11 @@
    "url": "https://careers.sig.com/jobs/11271?lang=en-us"
   },
   "sig:11332": {
-   "active": false,
+   "active": true,
    "category": "quant",
    "cities": [
     "Dublin"
    ],
-   "closed": "2026-12-08",
    "code": "J190",
    "company": "SIG",
    "countries": [
@@ -6916,7 +6971,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "locations": [
     "Dublin, Ireland"
    ],
@@ -7518,6 +7573,6 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8265868"
   }
  },
- "next_code": 270,
- "updated_at": "2026-12-08T05:26:20Z"
+ "next_code": 272,
+ "updated_at": "2026-12-08T17:10:18Z"
 }
