@@ -1,32 +1,32 @@
 {
  "Airbnb": {
-  "fetched": 191,
+  "fetched": 184,
+  "kept": 0,
+  "seconds": 0.0,
+  "status": "ok"
+ },
+ "Amazon": {
+  "fetched": 797,
+  "kept": 37,
+  "seconds": 13.3,
+  "status": "ok"
+ },
+ "Anthropic": {
+  "fetched": 680,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
  },
- "Amazon": {
-  "fetched": 789,
-  "kept": 37,
-  "seconds": 13.8,
-  "status": "ok"
- },
- "Anthropic": {
-  "fetched": 678,
-  "kept": 0,
-  "seconds": 0.3,
-  "status": "ok"
- },
  "Apple": {
-  "fetched": 185,
+  "fetched": 184,
   "kept": 31,
   "seconds": 6.2,
   "status": "ok"
  },
  "Bloomberg": {
-  "fetched": 176,
+  "fetched": 175,
   "kept": 0,
-  "seconds": 30.3,
+  "seconds": 27.0,
   "status": "ok"
  },
  "Citadel": {
@@ -38,13 +38,13 @@
   "status": "not_covered"
  },
  "Cloudflare": {
-  "fetched": 539,
+  "fetched": 540,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
  },
  "Coinbase": {
-  "fetched": 253,
+  "fetched": 256,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
@@ -54,39 +54,39 @@
   "status": "not_covered"
  },
  "DRW": {
-  "fetched": 150,
+  "fetched": 146,
   "kept": 4,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Da Vinci": {
   "fetched": 14,
   "kept": 1,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Databricks": {
-  "fetched": 825,
+  "fetched": 819,
   "kept": 5,
   "seconds": 0.1,
   "status": "ok"
  },
  "Datadog": {
-  "fetched": 394,
+  "fetched": 395,
   "kept": 3,
   "seconds": 0.1,
   "status": "ok"
  },
  "Figma": {
-  "fetched": 138,
+  "fetched": 142,
   "kept": 1,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Flow Traders": {
   "fetched": 46,
   "kept": 1,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "G-Research": {
@@ -96,37 +96,37 @@
  "GSA Capital": {
   "fetched": 10,
   "kept": 1,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Google": {
   "fetched": 55,
   "kept": 8,
-  "seconds": 2.4,
+  "seconds": 2.2,
   "status": "ok"
  },
  "Hudson River Trading": {
   "fetched": 84,
   "kept": 4,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "IMC": {
-  "fetched": 139,
+  "fetched": 141,
   "kept": 2,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Jane Street": {
   "fetched": 223,
   "kept": 11,
-  "seconds": 0.4,
+  "seconds": 0.2,
   "status": "ok"
  },
  "Jump Trading": {
   "fetched": 75,
   "kept": 4,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Marshall Wace": {
@@ -140,51 +140,51 @@
  "Meta": {
   "fetched": 625,
   "kept": 24,
-  "seconds": 1.7,
+  "seconds": 1.9,
   "status": "ok"
  },
  "Microsoft": {
-  "fetched": 143,
+  "fetched": 142,
   "kept": 8,
-  "seconds": 21.9,
+  "seconds": 26.0,
   "status": "ok"
  },
  "Millennium": {
   "fetched": 270,
   "kept": 0,
-  "seconds": 20.7,
+  "seconds": 22.9,
   "status": "ok"
  },
  "NVIDIA": {
-  "error": "GET https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395 failed after 3 tries: HTTP 429",
+  "error": "POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs failed after 3 tries: HTTP 429",
   "status": "failed"
  },
  "Netflix": {
   "fetched": 5,
   "kept": 0,
-  "seconds": 0.3,
+  "seconds": 0.5,
   "status": "ok"
  },
  "OpenAI": {
-  "fetched": 886,
+  "fetched": 881,
   "kept": 0,
   "seconds": 0.5,
   "status": "ok"
  },
  "Optiver": {
-  "fetched": 139,
+  "fetched": 138,
   "kept": 2,
-  "seconds": 6.2,
+  "seconds": 5.4,
   "status": "ok"
  },
  "Palantir": {
-  "fetched": 305,
+  "fetched": 308,
   "kept": 6,
-  "seconds": 0.5,
+  "seconds": 1.3,
   "status": "ok"
  },
  "Perplexity AI": {
-  "fetched": 145,
+  "fetched": 146,
   "kept": 3,
   "seconds": 0.1,
   "status": "ok"
@@ -192,37 +192,37 @@
  "Qube Research & Technologies": {
   "fetched": 213,
   "kept": 6,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "SIG": {
-  "fetched": 53,
+  "fetched": 52,
   "kept": 8,
-  "seconds": 0.6,
+  "seconds": 0.3,
   "status": "ok"
  },
  "Scale AI": {
-  "fetched": 159,
+  "fetched": 160,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Snowflake": {
   "fetched": 14,
   "kept": 5,
-  "seconds": 0.4,
+  "seconds": 0.3,
   "status": "ok"
  },
  "Spotify": {
-  "fetched": 103,
+  "fetched": 104,
   "kept": 3,
-  "seconds": 0.1,
+  "seconds": 0.8,
   "status": "ok"
  },
  "Squarepoint Capital": {
   "fetched": 86,
   "kept": 2,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Stripe": {
@@ -240,9 +240,9 @@
   "status": "not_covered"
  },
  "Tower Research Capital": {
-  "fetched": 90,
+  "fetched": 92,
   "kept": 2,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Two Sigma": {
@@ -254,7 +254,7 @@
   "status": "not_covered"
  },
  "Waymo": {
-  "fetched": 330,
+  "fetched": 332,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
@@ -262,7 +262,7 @@
  "XTX Markets": {
   "fetched": 8,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  }
 }
