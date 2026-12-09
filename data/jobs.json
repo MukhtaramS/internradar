@@ -1178,11 +1178,12 @@
    "url": "https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2"
   },
   "amazon:10623038": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Zurich"
    ],
+   "closed": "2026-12-09",
    "code": "J270",
    "company": "Amazon",
    "countries": [
@@ -2584,12 +2585,11 @@
    "url": "https://jobs.apple.com/en-us/details/200695289/cellular-rf-receiver-system-engineer-intern"
   },
   "apple:200695425": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "Copenhagen"
    ],
-   "closed": "2026-12-07",
    "code": "J252",
    "company": "Apple",
    "countries": [
@@ -2599,11 +2599,11 @@
    "europe_wide": false,
    "first_seen": "2026-11-30",
    "kind": "Internship",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "locations": [
     "Copenhagen, Denmark"
    ],
-   "posted": "2026-11-30",
+   "posted": "2026-12-09",
    "remote": false,
    "role": "Software",
    "season": null,
@@ -7146,11 +7146,12 @@
    "url": "https://careers.snowflake.com/us/en/job/e8e69bfe-22b4-4abe-b2cb-f60a73f190d5"
   },
   "spotify:2fa4af32-a782-4a77-b510-206ccf12f8b1": {
-   "active": true,
+   "active": false,
    "category": "faang_plus",
    "cities": [
     "Stockholm"
    ],
+   "closed": "2026-12-09",
    "code": "J265",
    "company": "Spotify",
    "countries": [
@@ -7175,11 +7176,12 @@
    "url": "https://jobs.lever.co/spotify/2fa4af32-a782-4a77-b510-206ccf12f8b1"
   },
   "spotify:a7434f24-4a92-4771-9a5e-82d3f73da02f": {
-   "active": true,
+   "active": false,
    "category": "faang_plus",
    "cities": [
     "London"
    ],
+   "closed": "2026-12-09",
    "code": "J266",
    "company": "Spotify",
    "countries": [
@@ -7204,11 +7206,12 @@
    "url": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f"
   },
   "spotify:e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304": {
-   "active": true,
+   "active": false,
    "category": "faang_plus",
    "cities": [
     "London"
    ],
+   "closed": "2026-12-09",
    "code": "J267",
    "company": "Spotify",
    "countries": [
@@ -7423,11 +7426,12 @@
    "url": "https://www.tower-research.com/open-positions/?gh_jid=8037860"
   },
   "tower-research-capital:8113986": {
-   "active": true,
+   "active": false,
    "category": "quant",
    "cities": [
     "London"
    ],
+   "closed": "2026-12-09",
    "code": "J201",
    "company": "Tower Research Capital",
    "countries": [
@@ -7574,5 +7578,5 @@
   }
  },
  "next_code": 272,
- "updated_at": "2026-12-09T02:55:55Z"
+ "updated_at": "2026-12-09T17:20:50Z"
 }
