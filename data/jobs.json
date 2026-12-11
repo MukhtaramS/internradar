@@ -2666,11 +2666,12 @@
    "url": "https://jobs.apple.com/en-us/details/200695425/software-engineering-intern-creativity-apps-copenhagen-denmark"
   },
   "apple:200695453": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Munich"
    ],
+   "closed": "2026-12-11",
    "code": "J260",
    "company": "Apple",
    "countries": [
@@ -5459,11 +5460,12 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557043468"
   },
   "microsoft:1970393557044053": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Tampere"
    ],
+   "closed": "2026-12-11",
    "code": "J211",
    "company": "Microsoft",
    "countries": [
@@ -5754,7 +5756,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-11",
    "locations": [
     "Switzerland, Zurich"
    ],
@@ -5781,11 +5783,11 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-11",
    "locations": [
     "Poland, Warsaw"
    ],
-   "posted": "2026-11-01",
+   "posted": "2026-11-25",
    "remote": false,
    "role": "Data",
    "season": null,
@@ -5810,12 +5812,12 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-11",
    "locations": [
     "Germany, Berlin",
     "Poland, Warsaw"
    ],
-   "posted": "2026-11-01",
+   "posted": "2026-11-25",
    "remote": false,
    "role": "Data",
    "season": null,
@@ -5869,7 +5871,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-11",
    "locations": [
     "Switzerland, Zurich"
    ],
@@ -5898,7 +5900,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-11",
    "locations": [
     "Switzerland, Zurich"
    ],
@@ -5927,7 +5929,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-11",
    "locations": [
     "Switzerland, Zurich"
    ],
@@ -5940,11 +5942,12 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Robotics-Simulation-and-Evaluation-PhD-Intern---Summer-2027_JR2027531"
   },
   "nvidia:JR2027826": {
-   "active": true,
+   "active": false,
    "category": "faang_plus",
    "cities": [
     "Warsaw"
    ],
+   "closed": "2026-12-11",
    "code": "J154",
    "company": "NVIDIA",
    "countries": [
@@ -5980,12 +5983,12 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-11",
    "locations": [
     "France, Remote",
     "Germany, Remote"
    ],
-   "posted": "2026-11-03",
+   "posted": "2026-11-25",
    "remote": true,
    "role": "Data",
    "season": "2027",
@@ -6056,11 +6059,12 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Developer-Technology-Engineering-Intern---Compute-Performance_JR2027949"
   },
   "nvidia:JR2028210": {
-   "active": true,
+   "active": false,
    "category": "faang_plus",
    "cities": [
     "Munich"
    ],
+   "closed": "2026-12-11",
    "code": "J158",
    "company": "NVIDIA",
    "countries": [
@@ -6086,11 +6090,12 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Munich/Developer-Technology-Engineering-Intern---Compute-Performance_JR2028210"
   },
   "nvidia:JR2028597": {
-   "active": true,
+   "active": false,
    "category": "faang_plus",
    "cities": [
     "Zurich"
    ],
+   "closed": "2026-12-11",
    "code": "J159",
    "company": "NVIDIA",
    "countries": [
@@ -6113,11 +6118,12 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Switzerland-Zurich/GenAI-Algorithms-Intern---Model-Optimization-for-Inference_JR2028597"
   },
   "nvidia:JR2029066": {
-   "active": true,
+   "active": false,
    "category": "faang_plus",
    "cities": [
     "Zurich"
    ],
+   "closed": "2026-12-11",
    "code": "J160",
    "company": "NVIDIA",
    "countries": [
@@ -6154,7 +6160,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-11",
    "locations": [
     "Switzerland, Zurich"
    ],
@@ -6209,11 +6215,11 @@
    "europe_wide": false,
    "first_seen": "2026-11-11",
    "kind": "Internship",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-11",
    "locations": [
     "Switzerland, Zurich"
    ],
-   "posted": "2026-11-12",
+   "posted": "2026-11-11",
    "remote": false,
    "role": "Hardware",
    "season": null,
@@ -6222,11 +6228,12 @@
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Switzerland-Zurich/GPU-Compiler-Intern_JR2029779"
   },
   "nvidia:JR2029780": {
-   "active": true,
+   "active": false,
    "category": "faang_plus",
    "cities": [
     "Helsinki"
    ],
+   "closed": "2026-12-11",
    "code": "J219",
    "company": "NVIDIA",
    "countries": [
@@ -6247,6 +6254,166 @@
    "title": "System Software Engineering Intern - 2027",
    "uid": "nvidia:JR2029780",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Finland-Helsinki/System-Software-Engineering-Intern---2027_JR2029780"
+  },
+  "nvidia:JR2029859": {
+   "active": true,
+   "category": "faang_plus",
+   "cities": [],
+   "code": "J274",
+   "company": "NVIDIA",
+   "countries": [
+    "DE"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-11",
+   "kind": "Internship",
+   "last_seen": "2026-12-11",
+   "locations": [
+    "Germany, Wuerselen"
+   ],
+   "posted": "2026-11-25",
+   "remote": false,
+   "role": "Software",
+   "season": null,
+   "title": "Developer Technology Intern - Video",
+   "uid": "nvidia:JR2029859",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859"
+  },
+  "nvidia:JR2030004": {
+   "active": true,
+   "category": "faang_plus",
+   "cities": [
+    "Reading"
+   ],
+   "code": "J275",
+   "company": "NVIDIA",
+   "countries": [
+    "GB"
+   ],
+   "degrees": [
+    "PhD"
+   ],
+   "europe_wide": false,
+   "first_seen": "2026-12-11",
+   "kind": "Internship",
+   "last_seen": "2026-12-11",
+   "locations": [
+    "UK, Reading",
+    "UK, Remote"
+   ],
+   "posted": "2026-11-17",
+   "remote": true,
+   "role": "AI/ML",
+   "season": "2027",
+   "title": "PhD Research Intern, AI for Climate and Weather Simulation - 2027",
+   "uid": "nvidia:JR2030004",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/UK-Remote/PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation---2027_JR2030004"
+  },
+  "nvidia:JR2030593": {
+   "active": true,
+   "category": "faang_plus",
+   "cities": [],
+   "code": "J276",
+   "company": "NVIDIA",
+   "countries": [
+    "DE"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-11",
+   "kind": "Internship",
+   "last_seen": "2026-12-11",
+   "locations": [
+    "Germany, Wuerselen"
+   ],
+   "posted": "2026-11-30",
+   "remote": false,
+   "role": "Infrastructure",
+   "season": null,
+   "title": "Software Engineer Intern - Test Infrastructure",
+   "uid": "nvidia:JR2030593",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593"
+  },
+  "nvidia:JR2030742": {
+   "active": true,
+   "category": "faang_plus",
+   "cities": [
+    "Zurich"
+   ],
+   "code": "J277",
+   "company": "NVIDIA",
+   "countries": [
+    "CH"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-11",
+   "kind": "Internship",
+   "last_seen": "2026-12-11",
+   "locations": [
+    "Switzerland, Zurich"
+   ],
+   "posted": "2026-12-02",
+   "remote": false,
+   "role": "AI/ML",
+   "season": "2027",
+   "title": "Research Scientist Intern - 2027",
+   "uid": "nvidia:JR2030742",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742"
+  },
+  "nvidia:JR2030743": {
+   "active": true,
+   "category": "faang_plus",
+   "cities": [],
+   "code": "J278",
+   "company": "NVIDIA",
+   "countries": [
+    "DE"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-11",
+   "kind": "Internship",
+   "last_seen": "2026-12-11",
+   "locations": [
+    "Germany, Wuerselen"
+   ],
+   "posted": "2026-12-02",
+   "remote": false,
+   "role": "Hardware",
+   "season": "2027",
+   "title": "Developer Technology Intern, AI SoC Performance - 2027",
+   "uid": "nvidia:JR2030743",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1"
+  },
+  "nvidia:JR2031053": {
+   "active": true,
+   "category": "faang_plus",
+   "cities": [
+    "Warsaw"
+   ],
+   "code": "J279",
+   "company": "NVIDIA",
+   "countries": [
+    "PL"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-11",
+   "kind": "Internship",
+   "last_seen": "2026-12-11",
+   "locations": [
+    "Poland, Remote",
+    "Poland, Warsaw"
+   ],
+   "posted": "2026-12-10",
+   "remote": true,
+   "role": "AI/ML",
+   "season": "2027",
+   "title": "Deep Learning Algorithm Engineering Intern - 2027",
+   "uid": "nvidia:JR2031053",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1"
   },
   "optiver:fpga-internship-2027-start": {
    "active": true,
@@ -7633,6 +7800,6 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8265868"
   }
  },
- "next_code": 274,
- "updated_at": "2026-12-11T00:38:52Z"
+ "next_code": 280,
+ "updated_at": "2026-12-11T15:47:32Z"
 }
