@@ -5571,11 +5571,12 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557050102"
   },
   "microsoft:1970393557053762": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Tampere"
    ],
+   "closed": "2026-12-13",
    "code": "J207",
    "company": "Microsoft",
    "countries": [
@@ -7829,5 +7830,5 @@
   }
  },
  "next_code": 281,
- "updated_at": "2026-12-13T00:32:13Z"
+ "updated_at": "2026-12-13T13:52:05Z"
 }

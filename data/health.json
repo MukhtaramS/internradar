@@ -6,9 +6,9 @@
   "status": "ok"
  },
  "Amazon": {
-  "fetched": 806,
+  "fetched": 805,
   "kept": 39,
-  "seconds": 13.5,
+  "seconds": 13.3,
   "status": "ok"
  },
  "Anthropic": {
@@ -20,13 +20,13 @@
  "Apple": {
   "fetched": 181,
   "kept": 30,
-  "seconds": 5.9,
+  "seconds": 5.8,
   "status": "ok"
  },
  "Bloomberg": {
   "fetched": 175,
   "kept": 0,
-  "seconds": 30.2,
+  "seconds": 29.0,
   "status": "ok"
  },
  "Citadel": {
@@ -38,7 +38,7 @@
   "status": "not_covered"
  },
  "Cloudflare": {
-  "fetched": 551,
+  "fetched": 552,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
@@ -80,13 +80,13 @@
  "Figma": {
   "fetched": 147,
   "kept": 1,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Flow Traders": {
-  "fetched": 43,
+  "fetched": 42,
   "kept": 1,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "G-Research": {
@@ -102,7 +102,7 @@
  "Google": {
   "fetched": 55,
   "kept": 8,
-  "seconds": 2.2,
+  "seconds": 2.3,
   "status": "ok"
  },
  "Hudson River Trading": {
@@ -114,7 +114,7 @@
  "IMC": {
   "fetched": 138,
   "kept": 2,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Jane Street": {
@@ -144,15 +144,15 @@
   "status": "ok"
  },
  "Microsoft": {
-  "fetched": 138,
-  "kept": 5,
-  "seconds": 20.0,
+  "fetched": 136,
+  "kept": 4,
+  "seconds": 23.2,
   "status": "ok"
  },
  "Millennium": {
   "fetched": 274,
   "kept": 0,
-  "seconds": 19.1,
+  "seconds": 18.8,
   "status": "ok"
  },
  "NVIDIA": {
@@ -168,19 +168,19 @@
  "OpenAI": {
   "fetched": 904,
   "kept": 0,
-  "seconds": 0.3,
+  "seconds": 0.4,
   "status": "ok"
  },
  "Optiver": {
   "fetched": 141,
   "kept": 2,
-  "seconds": 6.3,
+  "seconds": 5.7,
   "status": "ok"
  },
  "Palantir": {
   "fetched": 309,
   "kept": 6,
-  "seconds": 0.3,
+  "seconds": 1.9,
   "status": "ok"
  },
  "Perplexity AI": {
@@ -210,13 +210,13 @@
  "Snowflake": {
   "fetched": 13,
   "kept": 5,
-  "seconds": 0.4,
+  "seconds": 0.3,
   "status": "ok"
  },
  "Spotify": {
   "fetched": 0,
   "kept": 0,
-  "seconds": 0.2,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Squarepoint Capital": {
@@ -226,9 +226,9 @@
   "status": "ok"
  },
  "Stripe": {
-  "fetched": 732,
+  "fetched": 731,
   "kept": 3,
-  "seconds": 0.2,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Tesla": {
@@ -254,7 +254,7 @@
   "status": "not_covered"
  },
  "Waymo": {
-  "fetched": 332,
+  "fetched": 333,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
@@ -262,7 +262,7 @@
  "XTX Markets": {
   "fetched": 8,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  }
 }
