@@ -219,11 +219,12 @@
    "url": "https://www.amazon.jobs/en/jobs/10555855/2027-software-dev-engineer-intern-spain"
   },
   "amazon:10555867": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Turin"
    ],
+   "closed": "2026-12-14",
    "code": "J7",
    "company": "Amazon",
    "countries": [
@@ -468,11 +469,12 @@
    "url": "https://www.amazon.jobs/en/jobs/10571025/network-development-engineer-intern"
   },
   "amazon:10571716": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Berlin"
    ],
+   "closed": "2026-12-14",
    "code": "J16",
    "company": "Amazon",
    "countries": [
@@ -1260,11 +1262,12 @@
    "url": "https://www.amazon.jobs/en/jobs/10623064/hardware-development-intern-rivr"
   },
   "amazon:10625663": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Zurich"
    ],
+   "closed": "2026-12-14",
    "code": "J273",
    "company": "Amazon",
    "countries": [
@@ -1312,6 +1315,33 @@
    "title": "2027 Software Dev Engineer Intern - Edinburgh",
    "uid": "amazon:10626930",
    "url": "https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh"
+  },
+  "amazon:10627868": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Zurich"
+   ],
+   "code": "J281",
+   "company": "Amazon",
+   "countries": [
+    "CH"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-14",
+   "kind": "Internship",
+   "last_seen": "2026-12-14",
+   "locations": [
+    "Zurich, CHE"
+   ],
+   "posted": "2026-12-14",
+   "remote": false,
+   "role": "Software",
+   "season": null,
+   "title": "Electronics Engineer Intern, RIVR",
+   "uid": "amazon:10627868",
+   "url": "https://www.amazon.jobs/en/jobs/10627868/electronics-engineer-intern-rivr"
   },
   "amazon:3130528": {
    "active": false,
@@ -1683,12 +1713,11 @@
    "url": "https://jobs.apple.com/en-us/details/200686117/analog-design-automation-and-functional-verification-intern"
   },
   "apple:200686742": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "Munich"
    ],
-   "closed": "2026-11-13",
    "code": "J44",
    "company": "Apple",
    "countries": [
@@ -1698,11 +1727,11 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-11-13",
+   "last_seen": "2026-12-14",
    "locations": [
     "Munich, Germany"
    ],
-   "posted": "2026-10-01",
+   "posted": "2026-12-14",
    "remote": false,
    "role": "QA/Test",
    "season": null,
@@ -2037,12 +2066,11 @@
    "url": "https://jobs.apple.com/en-us/details/200690377/research-scientist-intern-human-centric-generative-ai"
   },
   "apple:200690378": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "Munich"
    ],
-   "closed": "2026-11-16",
    "code": "J57",
    "company": "Apple",
    "countries": [
@@ -2052,11 +2080,11 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-14",
    "locations": [
     "Munich, Germany"
    ],
-   "posted": "2026-10-20",
+   "posted": "2026-12-14",
    "remote": false,
    "role": "Hardware",
    "season": null,
@@ -2611,12 +2639,11 @@
    "url": "https://jobs.apple.com/en-us/details/200694900/defensive-ai-security-intern-paris-france"
   },
   "apple:200695155": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "Dublin"
    ],
-   "closed": "2026-11-23",
    "code": "J233",
    "company": "Apple",
    "countries": [
@@ -2626,11 +2653,11 @@
    "europe_wide": false,
    "first_seen": "2026-11-17",
    "kind": "Internship",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-14",
    "locations": [
     "Dublin, Ireland"
    ],
-   "posted": "2026-11-17",
+   "posted": "2026-12-14",
    "remote": false,
    "role": "QA/Test",
    "season": null,
@@ -2666,11 +2693,12 @@
    "url": "https://jobs.apple.com/en-us/details/200695289/cellular-rf-receiver-system-engineer-intern"
   },
   "apple:200695425": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Copenhagen"
    ],
+   "closed": "2026-12-14",
    "code": "J252",
    "company": "Apple",
    "countries": [
@@ -4502,12 +4530,13 @@
    "url": "https://www.jumptrading.com/hr/job?gh_jid=8000323"
   },
   "jump-trading:8010307": {
-   "active": true,
+   "active": false,
    "category": "quant",
    "cities": [
     "Amsterdam",
     "London"
    ],
+   "closed": "2026-12-14",
    "code": "J118",
    "company": "Jump Trading",
    "countries": [
@@ -4999,11 +5028,12 @@
    "url": "https://www.metacareers.com/jobs/1647286810370437"
   },
   "meta:1775227420261809": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Paris"
    ],
+   "closed": "2026-12-14",
    "code": "J131",
    "company": "Meta",
    "countries": [
@@ -7317,11 +7347,12 @@
    "url": "https://careers.snowflake.com/us/en/job/36706ca8-ea03-4bfb-91dc-c5fa1f0dc17e"
   },
   "snowflake:a92a900c-56c2-4cf6-8c2e-fcd183a84e58": {
-   "active": true,
+   "active": false,
    "category": "faang_plus",
    "cities": [
     "Zurich"
    ],
+   "closed": "2026-12-14",
    "code": "J228",
    "company": "Snowflake",
    "countries": [
@@ -7342,6 +7373,33 @@
    "title": "Software Engineer Intern - Zurich (2027)",
    "uid": "snowflake:a92a900c-56c2-4cf6-8c2e-fcd183a84e58",
    "url": "https://careers.snowflake.com/us/en/job/a92a900c-56c2-4cf6-8c2e-fcd183a84e58"
+  },
+  "snowflake:db558c7e-913d-4df2-8f19-56b67945bb52": {
+   "active": true,
+   "category": "faang_plus",
+   "cities": [
+    "Warsaw"
+   ],
+   "code": "J282",
+   "company": "Snowflake",
+   "countries": [
+    "PL"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-14",
+   "kind": "Internship",
+   "last_seen": "2026-12-14",
+   "locations": [
+    "Warsaw, Poland"
+   ],
+   "posted": "2026-12-14",
+   "remote": false,
+   "role": "AI/ML",
+   "season": "2027",
+   "title": "Applied AI Intern - Warsaw 2027",
+   "uid": "snowflake:db558c7e-913d-4df2-8f19-56b67945bb52",
+   "url": "https://careers.snowflake.com/us/en/job/db558c7e-913d-4df2-8f19-56b67945bb52"
   },
   "snowflake:e11c70eb-0800-4363-b609-264610878dce": {
    "active": true,
@@ -7829,6 +7887,6 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8265868"
   }
  },
- "next_code": 281,
- "updated_at": "2026-12-14T05:20:05Z"
+ "next_code": 283,
+ "updated_at": "2026-12-14T23:21:21Z"
 }
