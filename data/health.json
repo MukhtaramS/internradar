@@ -1,32 +1,32 @@
 {
  "Airbnb": {
-  "fetched": 176,
+  "fetched": 172,
   "kept": 0,
   "seconds": 0.0,
   "status": "ok"
  },
  "Amazon": {
-  "fetched": 812,
+  "fetched": 827,
   "kept": 37,
-  "seconds": 12.2,
+  "seconds": 12.5,
   "status": "ok"
  },
  "Anthropic": {
-  "fetched": 717,
+  "fetched": 720,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 0.2,
   "status": "ok"
  },
  "Apple": {
-  "fetched": 176,
+  "fetched": 179,
   "kept": 29,
-  "seconds": 5.3,
+  "seconds": 6.3,
   "status": "ok"
  },
  "Bloomberg": {
-  "fetched": 164,
+  "fetched": 165,
   "kept": 0,
-  "seconds": 28.7,
+  "seconds": 25.6,
   "status": "ok"
  },
  "Citadel": {
@@ -38,15 +38,15 @@
   "status": "not_covered"
  },
  "Cloudflare": {
-  "fetched": 556,
+  "fetched": 554,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
  },
  "Coinbase": {
-  "fetched": 228,
+  "fetched": 225,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "D. E. Shaw": {
@@ -54,7 +54,7 @@
   "status": "not_covered"
  },
  "DRW": {
-  "fetched": 147,
+  "fetched": 148,
   "kept": 4,
   "seconds": 0.0,
   "status": "ok"
@@ -62,23 +62,23 @@
  "Da Vinci": {
   "fetched": 16,
   "kept": 1,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Databricks": {
-  "fetched": 792,
+  "fetched": 782,
   "kept": 5,
   "seconds": 0.1,
   "status": "ok"
  },
  "Datadog": {
-  "fetched": 399,
+  "fetched": 403,
   "kept": 3,
   "seconds": 0.1,
   "status": "ok"
  },
  "Figma": {
-  "fetched": 154,
+  "fetched": 153,
   "kept": 1,
   "seconds": 0.0,
   "status": "ok"
@@ -100,9 +100,9 @@
   "status": "ok"
  },
  "Google": {
-  "fetched": 42,
+  "fetched": 39,
   "kept": 1,
-  "seconds": 2.2,
+  "seconds": 1.3,
   "status": "ok"
  },
  "Hudson River Trading": {
@@ -112,7 +112,7 @@
   "status": "ok"
  },
  "IMC": {
-  "fetched": 139,
+  "fetched": 138,
   "kept": 2,
   "seconds": 0.1,
   "status": "ok"
@@ -124,7 +124,7 @@
   "status": "ok"
  },
  "Jump Trading": {
-  "fetched": 60,
+  "fetched": 59,
   "kept": 2,
   "seconds": 0.0,
   "status": "ok"
@@ -138,35 +138,35 @@
   "status": "not_covered"
  },
  "Meta": {
-  "fetched": 619,
+  "fetched": 626,
   "kept": 22,
-  "seconds": 1.9,
+  "seconds": 1.0,
   "status": "ok"
  },
  "Microsoft": {
-  "fetched": 132,
+  "fetched": 134,
   "kept": 6,
-  "seconds": 24.2,
+  "seconds": 21.4,
   "status": "ok"
  },
  "Millennium": {
-  "fetched": 269,
+  "fetched": 267,
   "kept": 0,
-  "seconds": 25.3,
+  "seconds": 22.0,
   "status": "ok"
  },
  "NVIDIA": {
-  "error": "GET https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/Poland-Warsaw/Sales-Operations-Intern---2027_JR2030813 failed after 3 tries: HTTP 429",
+  "error": "POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs failed after 3 tries: HTTP 429",
   "status": "failed"
  },
  "Netflix": {
   "fetched": 5,
   "kept": 0,
-  "seconds": 0.3,
+  "seconds": 0.4,
   "status": "ok"
  },
  "OpenAI": {
-  "fetched": 905,
+  "fetched": 899,
   "kept": 0,
   "seconds": 0.4,
   "status": "ok"
@@ -174,17 +174,17 @@
  "Optiver": {
   "fetched": 137,
   "kept": 2,
-  "seconds": 5.7,
+  "seconds": 8.2,
   "status": "ok"
  },
  "Palantir": {
-  "fetched": 312,
+  "fetched": 311,
   "kept": 6,
-  "seconds": 35.1,
+  "seconds": 1.1,
   "status": "ok"
  },
  "Perplexity AI": {
-  "fetched": 147,
+  "fetched": 145,
   "kept": 3,
   "seconds": 0.1,
   "status": "ok"
@@ -198,7 +198,7 @@
  "SIG": {
   "fetched": 51,
   "kept": 8,
-  "seconds": 0.4,
+  "seconds": 0.2,
   "status": "ok"
  },
  "Scale AI": {
@@ -210,13 +210,13 @@
  "Snowflake": {
   "fetched": 12,
   "kept": 5,
-  "seconds": 0.3,
+  "seconds": 0.2,
   "status": "ok"
  },
  "Spotify": {
   "fetched": 0,
   "kept": 0,
-  "seconds": 0.6,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Squarepoint Capital": {
@@ -226,7 +226,7 @@
   "status": "ok"
  },
  "Stripe": {
-  "fetched": 736,
+  "fetched": 735,
   "kept": 3,
   "seconds": 0.1,
   "status": "ok"
@@ -254,7 +254,7 @@
   "status": "not_covered"
  },
  "Waymo": {
-  "fetched": 330,
+  "fetched": 321,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
