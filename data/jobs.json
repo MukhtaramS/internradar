@@ -5892,6 +5892,87 @@
    "uid": "microsoft:1970393557138179",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557138179"
   },
+  "microsoft:1970393557138795": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Barcelona"
+   ],
+   "code": "J287",
+   "company": "Microsoft",
+   "countries": [
+    "ES"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-16",
+   "kind": "Internship",
+   "last_seen": "2026-12-16",
+   "locations": [
+    "Spain, Barcelona, Barcelona"
+   ],
+   "posted": "2026-12-16",
+   "remote": false,
+   "role": "Software",
+   "season": null,
+   "title": "Software Engineering INTERN",
+   "uid": "microsoft:1970393557138795",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138795"
+  },
+  "microsoft:1970393557138802": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Cambridge"
+   ],
+   "code": "J288",
+   "company": "Microsoft",
+   "countries": [
+    "GB"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-16",
+   "kind": "Internship",
+   "last_seen": "2026-12-16",
+   "locations": [
+    "United Kingdom, Cambridgeshire, Cambridge"
+   ],
+   "posted": "2026-12-16",
+   "remote": false,
+   "role": "AI/ML",
+   "season": null,
+   "title": "Applied Scientist Intern - AI Agent Safety",
+   "uid": "microsoft:1970393557138802",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138802"
+  },
+  "microsoft:1970393557138809": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Cambridge"
+   ],
+   "code": "J289",
+   "company": "Microsoft",
+   "countries": [
+    "GB"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-16",
+   "kind": "Internship",
+   "last_seen": "2026-12-16",
+   "locations": [
+    "United Kingdom, Cambridgeshire, Cambridge"
+   ],
+   "posted": "2026-12-16",
+   "remote": false,
+   "role": "Hardware",
+   "season": null,
+   "title": "Research Intern - AI Agents, LLM Efficiency & GPU Optimization",
+   "uid": "microsoft:1970393557138809",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138809"
+  },
   "nvidia:JR2024606": {
    "active": true,
    "category": "faang_plus",
@@ -8009,6 +8090,6 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8265868"
   }
  },
- "next_code": 287,
- "updated_at": "2026-12-16T08:11:30Z"
+ "next_code": 290,
+ "updated_at": "2026-12-16T19:08:58Z"
 }
