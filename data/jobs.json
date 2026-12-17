@@ -1343,6 +1343,33 @@
    "uid": "amazon:10627868",
    "url": "https://www.amazon.jobs/en/jobs/10627868/electronics-engineer-intern-rivr"
   },
+  "amazon:10631867": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Berlin"
+   ],
+   "code": "J290",
+   "company": "Amazon",
+   "countries": [
+    "DE"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-17",
+   "kind": "Internship",
+   "last_seen": "2026-12-17",
+   "locations": [
+    "Berlin, DEU"
+   ],
+   "posted": "2026-12-17",
+   "remote": false,
+   "role": "Software",
+   "season": null,
+   "title": "Software Dev Engineer Intern",
+   "uid": "amazon:10631867",
+   "url": "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern"
+  },
   "amazon:3130528": {
    "active": false,
    "category": "faang",
@@ -2642,11 +2669,12 @@
    "url": "https://jobs.apple.com/en-us/details/200694900/defensive-ai-security-intern-paris-france"
   },
   "apple:200695155": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Dublin"
    ],
+   "closed": "2026-12-17",
    "code": "J233",
    "company": "Apple",
    "countries": [
@@ -5973,6 +6001,33 @@
    "uid": "microsoft:1970393557138809",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557138809"
   },
+  "microsoft:1970393557139610": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Cambridge"
+   ],
+   "code": "J291",
+   "company": "Microsoft",
+   "countries": [
+    "GB"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-17",
+   "kind": "Internship",
+   "last_seen": "2026-12-17",
+   "locations": [
+    "United Kingdom, Cambridgeshire, Cambridge"
+   ],
+   "posted": "2026-12-17",
+   "remote": false,
+   "role": "AI/ML",
+   "season": null,
+   "title": "Cambridge Research Intern - Systems for efficient LLM inference",
+   "uid": "microsoft:1970393557139610",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139610"
+  },
   "nvidia:JR2024606": {
    "active": true,
    "category": "faang_plus",
@@ -8090,6 +8145,6 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8265868"
   }
  },
- "next_code": 290,
- "updated_at": "2026-12-17T07:46:10Z"
+ "next_code": 292,
+ "updated_at": "2026-12-17T15:23:25Z"
 }
