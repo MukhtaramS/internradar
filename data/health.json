@@ -1,14 +1,14 @@
 {
  "Airbnb": {
-  "fetched": 179,
+  "fetched": 181,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
  },
  "Amazon": {
-  "fetched": 834,
+  "fetched": 832,
   "kept": 38,
-  "seconds": 13.0,
+  "seconds": 14.0,
   "status": "ok"
  },
  "Anthropic": {
@@ -18,15 +18,15 @@
   "status": "ok"
  },
  "Apple": {
-  "fetched": 192,
+  "fetched": 194,
   "kept": 28,
-  "seconds": 6.0,
+  "seconds": 6.4,
   "status": "ok"
  },
  "Bloomberg": {
   "fetched": 165,
   "kept": 0,
-  "seconds": 26.2,
+  "seconds": 26.4,
   "status": "ok"
  },
  "Citadel": {
@@ -38,7 +38,7 @@
   "status": "not_covered"
  },
  "Cloudflare": {
-  "fetched": 555,
+  "fetched": 558,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
@@ -66,13 +66,13 @@
   "status": "ok"
  },
  "Databricks": {
-  "fetched": 765,
+  "fetched": 754,
   "kept": 5,
   "seconds": 0.1,
   "status": "ok"
  },
  "Datadog": {
-  "fetched": 404,
+  "fetched": 402,
   "kept": 3,
   "seconds": 0.1,
   "status": "ok"
@@ -86,7 +86,7 @@
  "Flow Traders": {
   "fetched": 41,
   "kept": 1,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "G-Research": {
@@ -96,13 +96,13 @@
  "GSA Capital": {
   "fetched": 10,
   "kept": 1,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Google": {
   "fetched": 40,
   "kept": 1,
-  "seconds": 1.3,
+  "seconds": 1.4,
   "status": "ok"
  },
  "Hudson River Trading": {
@@ -112,7 +112,7 @@
   "status": "ok"
  },
  "IMC": {
-  "fetched": 136,
+  "fetched": 135,
   "kept": 2,
   "seconds": 0.1,
   "status": "ok"
@@ -138,35 +138,35 @@
   "status": "not_covered"
  },
  "Meta": {
-  "fetched": 619,
+  "fetched": 618,
   "kept": 22,
-  "seconds": 1.7,
+  "seconds": 3.2,
   "status": "ok"
  },
  "Microsoft": {
   "fetched": 145,
   "kept": 10,
-  "seconds": 22.1,
+  "seconds": 21.2,
   "status": "ok"
  },
  "Millennium": {
-  "fetched": 264,
+  "fetched": 262,
   "kept": 0,
-  "seconds": 24.0,
+  "seconds": 19.7,
   "status": "ok"
  },
  "NVIDIA": {
-  "error": "POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs failed after 3 tries: HTTP 429",
+  "error": "GET https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/Vietnam-Hanoi/AI-Research-Intern--TAO-Multi-Modal-Model-Development---2026_JR2021301 failed after 3 tries: HTTP 429",
   "status": "failed"
  },
  "Netflix": {
-  "fetched": 6,
+  "fetched": 7,
   "kept": 0,
-  "seconds": 0.4,
+  "seconds": 0.2,
   "status": "ok"
  },
  "OpenAI": {
-  "fetched": 883,
+  "fetched": 890,
   "kept": 0,
   "seconds": 0.4,
   "status": "ok"
@@ -174,13 +174,13 @@
  "Optiver": {
   "fetched": 140,
   "kept": 2,
-  "seconds": 5.9,
+  "seconds": 6.7,
   "status": "ok"
  },
  "Palantir": {
   "fetched": 314,
   "kept": 6,
-  "seconds": 1.2,
+  "seconds": 1.9,
   "status": "ok"
  },
  "Perplexity AI": {
@@ -196,11 +196,11 @@
   "status": "ok"
  },
  "SIG": {
-  "error": "GET https://careers.sig.com/api/jobs failed after 3 tries: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7f5b524dfe00>, 'Connectio",
+  "error": "GET https://careers.sig.com/api/jobs failed after 3 tries: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7fbff5282c60>, 'Connectio",
   "status": "failed"
  },
  "Scale AI": {
-  "fetched": 154,
+  "fetched": 153,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
@@ -208,13 +208,13 @@
  "Snowflake": {
   "fetched": 12,
   "kept": 5,
-  "seconds": 0.3,
+  "seconds": 0.2,
   "status": "ok"
  },
  "Spotify": {
   "fetched": 0,
   "kept": 0,
-  "seconds": 11.9,
+  "seconds": 1.1,
   "status": "ok"
  },
  "Squarepoint Capital": {
@@ -260,7 +260,7 @@
  "XTX Markets": {
   "fetched": 8,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  }
 }
