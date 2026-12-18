@@ -1364,11 +1364,38 @@
    ],
    "posted": "2026-12-17",
    "remote": false,
-   "role": "Software",
+   "role": "Infrastructure",
    "season": null,
-   "title": "Software Dev Engineer Intern",
+   "title": "Software Dev Engineer Internship, Database,  DBS Redshift",
    "uid": "amazon:10631867",
-   "url": "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern"
+   "url": "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift"
+  },
+  "amazon:10631868": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Dresden"
+   ],
+   "code": "J293",
+   "company": "Amazon",
+   "countries": [
+    "DE"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-18",
+   "kind": "Internship",
+   "last_seen": "2026-12-18",
+   "locations": [
+    "Dresden, DEU"
+   ],
+   "posted": "2026-12-17",
+   "remote": false,
+   "role": "Infrastructure",
+   "season": null,
+   "title": "Software Dev Engineer Internship, Amazon Linux",
+   "uid": "amazon:10631868",
+   "url": "https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux"
   },
   "amazon:10633146": {
    "active": true,
@@ -1396,6 +1423,33 @@
    "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",
    "uid": "amazon:10633146",
    "url": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition"
+  },
+  "amazon:10633251": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Zurich"
+   ],
+   "code": "J294",
+   "company": "Amazon",
+   "countries": [
+    "CH"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-18",
+   "kind": "Internship",
+   "last_seen": "2026-12-18",
+   "locations": [
+    "Zurich, CHE"
+   ],
+   "posted": "2026-12-18",
+   "remote": false,
+   "role": "Hardware",
+   "season": null,
+   "title": "Hardware Development Intern - Testing, RIVR",
+   "uid": "amazon:10633251",
+   "url": "https://www.amazon.jobs/en/jobs/10633251/hardware-development-intern-testing-rivr"
   },
   "amazon:3130528": {
    "active": false,
@@ -3108,6 +3162,33 @@
    "uid": "apple:200698078",
    "url": "https://jobs.apple.com/en-us/details/200698078/internship-applied-machine-learning-developer-publications-intelligence"
   },
+  "apple:200701681": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Cambridge"
+   ],
+   "code": "J295",
+   "company": "Apple",
+   "countries": [
+    "GB"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-18",
+   "kind": "Internship",
+   "last_seen": "2026-12-18",
+   "locations": [
+    "Cambridge, United Kingdom"
+   ],
+   "posted": "2026-12-18",
+   "remote": false,
+   "role": "Data",
+   "season": null,
+   "title": "Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation",
+   "uid": "apple:200701681",
+   "url": "https://jobs.apple.com/en-us/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation"
+  },
   "da-vinci:4196845101": {
    "active": true,
    "category": "quant",
@@ -3325,11 +3406,12 @@
    "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186"
   },
   "datadog:8181440": {
-   "active": true,
+   "active": false,
    "category": "faang_plus",
    "cities": [
     "Paris"
    ],
+   "closed": "2026-12-18",
    "code": "J74",
    "company": "Datadog",
    "countries": [
@@ -5039,11 +5121,12 @@
    "url": "https://www.metacareers.com/jobs/1463189352436520"
   },
   "meta:1464655882214150": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Paris"
    ],
+   "closed": "2026-12-18",
    "code": "J129",
    "company": "Meta",
    "countries": [
@@ -5064,6 +5147,33 @@
    "title": "Research Scientist Intern - Omnilingual - FAIR",
    "uid": "meta:1464655882214150",
    "url": "https://www.metacareers.com/jobs/1464655882214150"
+  },
+  "meta:1584010830440215": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Zurich"
+   ],
+   "code": "J296",
+   "company": "Meta",
+   "countries": [
+    "CH"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-18",
+   "kind": "Internship",
+   "last_seen": "2026-12-18",
+   "locations": [
+    "Zurich, Switzerland"
+   ],
+   "posted": null,
+   "remote": false,
+   "role": "AI/ML",
+   "season": null,
+   "title": "Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI",
+   "uid": "meta:1584010830440215",
+   "url": "https://www.metacareers.com/jobs/1584010830440215"
   },
   "meta:1647286810370437": {
    "active": true,
@@ -5356,6 +5466,35 @@
    "title": "Research Scientist Intern, AI Core Machine Learning (MSc)",
    "uid": "meta:2381366716034460",
    "url": "https://www.metacareers.com/jobs/2381366716034460"
+  },
+  "meta:2700681457060166": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "London"
+   ],
+   "code": "J297",
+   "company": "Meta",
+   "countries": [
+    "GB"
+   ],
+   "degrees": [
+    "PhD"
+   ],
+   "europe_wide": false,
+   "first_seen": "2026-12-18",
+   "kind": "Internship",
+   "last_seen": "2026-12-18",
+   "locations": [
+    "London, UK"
+   ],
+   "posted": null,
+   "remote": false,
+   "role": "AI/ML",
+   "season": null,
+   "title": "Research Scientist Intern, AI & Compute Foundation - MTIA SW (PhD)",
+   "uid": "meta:2700681457060166",
+   "url": "https://www.metacareers.com/jobs/2700681457060166"
   },
   "meta:848358355026771": {
    "active": true,
@@ -8172,6 +8311,6 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8265868"
   }
  },
- "next_code": 293,
- "updated_at": "2026-12-18T13:24:33Z"
+ "next_code": 298,
+ "updated_at": "2026-12-18T18:28:35Z"
 }
