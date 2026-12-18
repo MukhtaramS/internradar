@@ -1370,6 +1370,33 @@
    "uid": "amazon:10631867",
    "url": "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern"
   },
+  "amazon:10633146": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Zurich"
+   ],
+   "code": "J292",
+   "company": "Amazon",
+   "countries": [
+    "CH"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-18",
+   "kind": "Internship",
+   "last_seen": "2026-12-18",
+   "locations": [
+    "Zurich, CHE"
+   ],
+   "posted": "2026-12-18",
+   "remote": false,
+   "role": "AI/ML",
+   "season": "2027",
+   "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",
+   "uid": "amazon:10633146",
+   "url": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition"
+  },
   "amazon:3130528": {
    "active": false,
    "category": "faang",
@@ -8145,6 +8172,6 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8265868"
   }
  },
- "next_code": 292,
- "updated_at": "2026-12-18T05:58:56Z"
+ "next_code": 293,
+ "updated_at": "2026-12-18T13:24:33Z"
 }
