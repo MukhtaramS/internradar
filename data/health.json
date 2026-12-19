@@ -8,13 +8,13 @@
  "Amazon": {
   "fetched": 839,
   "kept": 41,
-  "seconds": 14.7,
+  "seconds": 15.1,
   "status": "ok"
  },
  "Anthropic": {
   "fetched": 726,
   "kept": 0,
-  "seconds": 0.2,
+  "seconds": 0.3,
   "status": "ok"
  },
  "Apple": {
@@ -26,7 +26,7 @@
  "Bloomberg": {
   "fetched": 160,
   "kept": 0,
-  "seconds": 26.5,
+  "seconds": 25.8,
   "status": "ok"
  },
  "Citadel": {
@@ -56,7 +56,7 @@
  "DRW": {
   "fetched": 144,
   "kept": 4,
-  "seconds": 0.1,
+  "seconds": 0.3,
   "status": "ok"
  },
  "Da Vinci": {
@@ -120,7 +120,7 @@
  "Jane Street": {
   "fetched": 214,
   "kept": 11,
-  "seconds": 0.4,
+  "seconds": 0.6,
   "status": "ok"
  },
  "Jump Trading": {
@@ -138,21 +138,21 @@
   "status": "not_covered"
  },
  "Meta": {
-  "fetched": 599,
+  "fetched": 596,
   "kept": 23,
-  "seconds": 1.3,
+  "seconds": 1.7,
   "status": "ok"
  },
  "Microsoft": {
-  "fetched": 146,
+  "fetched": 145,
   "kept": 10,
-  "seconds": 22.1,
+  "seconds": 26.0,
   "status": "ok"
  },
  "Millennium": {
   "fetched": 260,
   "kept": 0,
-  "seconds": 19.2,
+  "seconds": 22.9,
   "status": "ok"
  },
  "NVIDIA": {
@@ -162,11 +162,11 @@
  "Netflix": {
   "fetched": 7,
   "kept": 0,
-  "seconds": 0.3,
+  "seconds": 0.5,
   "status": "ok"
  },
  "OpenAI": {
-  "fetched": 907,
+  "fetched": 906,
   "kept": 0,
   "seconds": 0.4,
   "status": "ok"
@@ -174,19 +174,19 @@
  "Optiver": {
   "fetched": 139,
   "kept": 2,
-  "seconds": 6.3,
+  "seconds": 5.9,
   "status": "ok"
  },
  "Palantir": {
   "fetched": 315,
   "kept": 6,
-  "seconds": 0.7,
+  "seconds": 0.5,
   "status": "ok"
  },
  "Perplexity AI": {
   "fetched": 152,
   "kept": 3,
-  "seconds": 0.1,
+  "seconds": 0.3,
   "status": "ok"
  },
  "Qube Research & Technologies": {
@@ -196,7 +196,7 @@
   "status": "ok"
  },
  "SIG": {
-  "error": "GET https://careers.sig.com/api/jobs failed after 3 tries: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7f7552c8a000>, 'Connectio",
+  "error": "GET https://careers.sig.com/api/jobs failed after 3 tries: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7fc5ffdd93d0>, 'Connectio",
   "status": "failed"
  },
  "Scale AI": {
@@ -214,7 +214,7 @@
  "Spotify": {
   "fetched": 0,
   "kept": 0,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Squarepoint Capital": {
@@ -252,7 +252,7 @@
   "status": "not_covered"
  },
  "Waymo": {
-  "fetched": 313,
+  "fetched": 312,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
