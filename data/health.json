@@ -8,7 +8,7 @@
  "Amazon": {
   "fetched": 839,
   "kept": 41,
-  "seconds": 20.2,
+  "seconds": 19.9,
   "status": "ok"
  },
  "Anthropic": {
@@ -26,7 +26,7 @@
  "Bloomberg": {
   "fetched": 160,
   "kept": 0,
-  "seconds": 27.7,
+  "seconds": 27.4,
   "status": "ok"
  },
  "Citadel": {
@@ -102,7 +102,7 @@
  "Google": {
   "fetched": 41,
   "kept": 1,
-  "seconds": 2.3,
+  "seconds": 2.5,
   "status": "ok"
  },
  "Hudson River Trading": {
@@ -140,23 +140,23 @@
  "Meta": {
   "fetched": 594,
   "kept": 23,
-  "seconds": 1.0,
+  "seconds": 1.8,
   "status": "ok"
  },
  "Microsoft": {
   "fetched": 145,
   "kept": 9,
-  "seconds": 25.0,
+  "seconds": 25.3,
   "status": "ok"
  },
  "Millennium": {
   "fetched": 260,
   "kept": 0,
-  "seconds": 17.4,
+  "seconds": 17.0,
   "status": "ok"
  },
  "NVIDIA": {
-  "error": "GET https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226 failed after 3 tries: HTTP 429",
+  "error": "POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs failed after 3 tries: HTTP 429",
   "status": "failed"
  },
  "Netflix": {
@@ -168,19 +168,19 @@
  "OpenAI": {
   "fetched": 904,
   "kept": 0,
-  "seconds": 0.4,
+  "seconds": 0.3,
   "status": "ok"
  },
  "Optiver": {
   "fetched": 139,
   "kept": 2,
-  "seconds": 5.9,
+  "seconds": 5.7,
   "status": "ok"
  },
  "Palantir": {
   "fetched": 315,
   "kept": 6,
-  "seconds": 0.4,
+  "seconds": 0.7,
   "status": "ok"
  },
  "Perplexity AI": {
@@ -196,7 +196,7 @@
   "status": "ok"
  },
  "SIG": {
-  "error": "GET https://careers.sig.com/api/jobs failed after 3 tries: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7fb171085970>, 'Connectio",
+  "error": "GET https://careers.sig.com/api/jobs failed after 3 tries: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7ff11e4e8e30>, 'Connectio",
   "status": "failed"
  },
  "Scale AI": {
@@ -214,17 +214,17 @@
  "Spotify": {
   "fetched": 0,
   "kept": 0,
-  "seconds": 0.7,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Squarepoint Capital": {
   "fetched": 84,
   "kept": 2,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Stripe": {
-  "fetched": 741,
+  "fetched": 740,
   "kept": 3,
   "seconds": 0.1,
   "status": "ok"
