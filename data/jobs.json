@@ -5893,11 +5893,12 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557072640"
   },
   "microsoft:1970393557075448": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Cambridge"
    ],
+   "closed": "2026-12-20",
    "code": "J239",
    "company": "Microsoft",
    "countries": [
@@ -8312,5 +8313,5 @@
   }
  },
  "next_code": 298,
- "updated_at": "2026-12-20T00:06:51Z"
+ "updated_at": "2026-12-20T05:42:45Z"
 }
