@@ -1877,12 +1877,11 @@
    "url": "https://jobs.apple.com/en-us/details/200687209/internship-software-engineering-ai-augmented-static-code-analysis"
   },
   "apple:200687446": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "Munich"
    ],
-   "closed": "2026-11-24",
    "code": "J46",
    "company": "Apple",
    "countries": [
@@ -1892,11 +1891,11 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-12-21",
    "locations": [
     "Munich, Germany"
    ],
-   "posted": "2026-10-08",
+   "posted": "2026-12-21",
    "remote": false,
    "role": "Hardware",
    "season": null,
@@ -3244,11 +3243,12 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002"
   },
   "databricks:6866534002": {
-   "active": true,
+   "active": false,
    "category": "faang_plus",
    "cities": [
     "Amsterdam"
    ],
+   "closed": "2026-12-21",
    "code": "J68",
    "company": "Databricks",
    "countries": [
@@ -3597,11 +3597,12 @@
    "url": "https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004"
   },
   "flow-traders:8260920": {
-   "active": true,
+   "active": false,
    "category": "quant",
    "cities": [
     "Amsterdam"
    ],
+   "closed": "2026-12-21",
    "code": "J81",
    "company": "Flow Traders",
    "countries": [
@@ -4128,11 +4129,12 @@
    "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059837"
   },
   "hudson-river-trading:8257369": {
-   "active": true,
+   "active": false,
    "category": "quant",
    "cities": [
     "London"
    ],
+   "closed": "2026-12-21",
    "code": "J98",
    "company": "Hudson River Trading",
    "countries": [
@@ -5176,11 +5178,12 @@
    "url": "https://www.metacareers.com/jobs/1584010830440215"
   },
   "meta:1647286810370437": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Paris"
    ],
+   "closed": "2026-12-21",
    "code": "J130",
    "company": "Meta",
    "countries": [
@@ -6194,6 +6197,33 @@
    "title": "Cambridge Research Intern - Systems for efficient LLM inference",
    "uid": "microsoft:1970393557139610",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557139610"
+  },
+  "microsoft:1970393557140133": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Cambridge"
+   ],
+   "code": "J298",
+   "company": "Microsoft",
+   "countries": [
+    "GB"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-21",
+   "kind": "Internship",
+   "last_seen": "2026-12-21",
+   "locations": [
+    "United Kingdom, Cambridgeshire, Cambridge"
+   ],
+   "posted": "2026-12-21",
+   "remote": false,
+   "role": "AI/ML",
+   "season": null,
+   "title": "Applied Scientist Intern - Multi-Person Tracking",
+   "uid": "microsoft:1970393557140133",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140133"
   },
   "nvidia:JR2024606": {
    "active": true,
@@ -7256,12 +7286,11 @@
    "url": "https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92"
   },
   "qube-research-technologies:8623972002": {
-   "active": false,
+   "active": true,
    "category": "quant",
    "cities": [
     "Paris"
    ],
-   "closed": "2026-12-15",
    "code": "J177",
    "company": "Qube Research & Technologies",
    "countries": [
@@ -7271,7 +7300,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-21",
    "locations": [
     "Paris, London"
    ],
@@ -7718,11 +7747,12 @@
    "url": "https://careers.sig.com/jobs/11333?lang=en-us"
   },
   "snowflake:1181b78f-cef2-4078-970f-ebdf96fbeca5": {
-   "active": true,
+   "active": false,
    "category": "faang_plus",
    "cities": [
     "Warsaw"
    ],
+   "closed": "2026-12-21",
    "code": "J220",
    "company": "Snowflake",
    "countries": [
@@ -8312,6 +8342,6 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8265868"
   }
  },
- "next_code": 298,
- "updated_at": "2026-12-21T06:21:07Z"
+ "next_code": 299,
+ "updated_at": "2026-12-21T16:14:18Z"
 }
