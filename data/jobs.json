@@ -5037,11 +5037,12 @@
    "url": "https://www.metacareers.com/jobs/1418948513778654"
   },
   "meta:1420325362923811": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Zurich"
    ],
+   "closed": "2026-12-21",
    "code": "J126",
    "company": "Meta",
    "countries": [
@@ -8343,5 +8344,5 @@
   }
  },
  "next_code": 299,
- "updated_at": "2026-12-21T16:14:18Z"
+ "updated_at": "2026-12-21T23:21:20Z"
 }
