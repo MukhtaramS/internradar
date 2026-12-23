@@ -3025,11 +3025,12 @@
    "url": "https://jobs.apple.com/en-us/details/200697040/internship-cellular-rf-transmitter-systems-engineering"
   },
   "apple:200697050": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Cambridge"
    ],
+   "closed": "2026-12-23",
    "code": "J261",
    "company": "Apple",
    "countries": [
@@ -8347,5 +8348,5 @@
   }
  },
  "next_code": 299,
- "updated_at": "2026-12-23T06:36:27Z"
+ "updated_at": "2026-12-23T14:23:42Z"
 }
