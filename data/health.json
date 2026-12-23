@@ -1,18 +1,18 @@
 {
  "Airbnb": {
-  "fetched": 193,
+  "fetched": 196,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
  },
  "Amazon": {
-  "fetched": 838,
+  "fetched": 835,
   "kept": 40,
-  "seconds": 13.5,
+  "seconds": 13.3,
   "status": "ok"
  },
  "Anthropic": {
-  "fetched": 731,
+  "fetched": 733,
   "kept": 0,
   "seconds": 0.2,
   "status": "ok"
@@ -20,13 +20,13 @@
  "Apple": {
   "fetched": 187,
   "kept": 30,
-  "seconds": 6.4,
+  "seconds": 6.1,
   "status": "ok"
  },
  "Bloomberg": {
   "fetched": 153,
   "kept": 0,
-  "seconds": 26.2,
+  "seconds": 25.2,
   "status": "ok"
  },
  "Citadel": {
@@ -38,13 +38,13 @@
   "status": "not_covered"
  },
  "Cloudflare": {
-  "fetched": 558,
+  "fetched": 560,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
  },
  "Coinbase": {
-  "fetched": 220,
+  "fetched": 221,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
@@ -54,7 +54,7 @@
   "status": "not_covered"
  },
  "DRW": {
-  "fetched": 140,
+  "fetched": 138,
   "kept": 4,
   "seconds": 0.1,
   "status": "ok"
@@ -62,17 +62,17 @@
  "Da Vinci": {
   "fetched": 22,
   "kept": 1,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Databricks": {
-  "fetched": 731,
+  "fetched": 729,
   "kept": 4,
   "seconds": 0.1,
   "status": "ok"
  },
  "Datadog": {
-  "fetched": 394,
+  "fetched": 392,
   "kept": 2,
   "seconds": 0.1,
   "status": "ok"
@@ -102,7 +102,7 @@
  "Google": {
   "fetched": 40,
   "kept": 1,
-  "seconds": 1.4,
+  "seconds": 1.3,
   "status": "ok"
  },
  "Hudson River Trading": {
@@ -112,7 +112,7 @@
   "status": "ok"
  },
  "IMC": {
-  "fetched": 142,
+  "fetched": 143,
   "kept": 2,
   "seconds": 0.1,
   "status": "ok"
@@ -138,35 +138,35 @@
   "status": "not_covered"
  },
  "Meta": {
-  "fetched": 594,
-  "kept": 20,
-  "seconds": 2.4,
+  "fetched": 596,
+  "kept": 19,
+  "seconds": 1.8,
   "status": "ok"
  },
  "Microsoft": {
-  "fetched": 144,
+  "fetched": 143,
   "kept": 10,
-  "seconds": 26.2,
+  "seconds": 24.5,
   "status": "ok"
  },
  "Millennium": {
   "fetched": 262,
   "kept": 0,
-  "seconds": 20.2,
+  "seconds": 21.0,
   "status": "ok"
  },
  "NVIDIA": {
-  "error": "GET https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/China-Shenzhen/AI-Developer-Technology-Engineering-Intern---2027_JR2024818 failed after 3 tries: HTTP 429",
+  "error": "POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs failed after 3 tries: HTTP 429",
   "status": "failed"
  },
  "Netflix": {
   "fetched": 7,
   "kept": 0,
-  "seconds": 0.3,
+  "seconds": 0.2,
   "status": "ok"
  },
  "OpenAI": {
-  "fetched": 892,
+  "fetched": 893,
   "kept": 0,
   "seconds": 0.4,
   "status": "ok"
@@ -174,17 +174,17 @@
  "Optiver": {
   "fetched": 131,
   "kept": 2,
-  "seconds": 6.5,
+  "seconds": 6.4,
   "status": "ok"
  },
  "Palantir": {
   "fetched": 315,
   "kept": 6,
-  "seconds": 0.5,
+  "seconds": 0.3,
   "status": "ok"
  },
  "Perplexity AI": {
-  "fetched": 150,
+  "fetched": 148,
   "kept": 3,
   "seconds": 0.1,
   "status": "ok"
@@ -196,7 +196,7 @@
   "status": "ok"
  },
  "SIG": {
-  "error": "GET https://careers.sig.com/api/jobs failed after 3 tries: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7ff50b6baae0>, 'Connectio",
+  "error": "GET https://careers.sig.com/api/jobs failed after 3 tries: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7fba7a5f2090>, 'Connectio",
   "status": "failed"
  },
  "Scale AI": {
@@ -208,13 +208,13 @@
  "Snowflake": {
   "fetched": 11,
   "kept": 4,
-  "seconds": 0.3,
+  "seconds": 0.2,
   "status": "ok"
  },
  "Spotify": {
   "fetched": 0,
   "kept": 0,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Squarepoint Capital": {
@@ -224,7 +224,7 @@
   "status": "ok"
  },
  "Stripe": {
-  "fetched": 729,
+  "fetched": 727,
   "kept": 3,
   "seconds": 0.1,
   "status": "ok"
@@ -252,7 +252,7 @@
   "status": "not_covered"
  },
  "Waymo": {
-  "fetched": 310,
+  "fetched": 309,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
@@ -260,7 +260,7 @@
  "XTX Markets": {
   "fetched": 9,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  }
 }
