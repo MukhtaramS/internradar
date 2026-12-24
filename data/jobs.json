@@ -6230,6 +6230,33 @@
    "uid": "microsoft:1970393557140133",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557140133"
   },
+  "microsoft:1970393557158988": {
+   "active": true,
+   "category": "faang",
+   "cities": [
+    "Cambridge"
+   ],
+   "code": "J299",
+   "company": "Microsoft",
+   "countries": [
+    "GB"
+   ],
+   "degrees": [],
+   "europe_wide": false,
+   "first_seen": "2026-12-24",
+   "kind": "Internship",
+   "last_seen": "2026-12-24",
+   "locations": [
+    "United Kingdom, Cambridgeshire, Cambridge"
+   ],
+   "posted": "2026-12-24",
+   "remote": false,
+   "role": "AI/ML",
+   "season": null,
+   "title": "Research Internship - Robotics and Control",
+   "uid": "microsoft:1970393557158988",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988"
+  },
   "nvidia:JR2024606": {
    "active": true,
    "category": "faang_plus",
@@ -8347,6 +8374,6 @@
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8265868"
   }
  },
- "next_code": 299,
- "updated_at": "2026-12-24T07:56:53Z"
+ "next_code": 300,
+ "updated_at": "2026-12-24T16:00:56Z"
 }
