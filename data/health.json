@@ -2,13 +2,13 @@
  "Airbnb": {
   "fetched": 198,
   "kept": 0,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Amazon": {
-  "fetched": 838,
+  "fetched": 839,
   "kept": 40,
-  "seconds": 12.9,
+  "seconds": 14.1,
   "status": "ok"
  },
  "Anthropic": {
@@ -20,13 +20,13 @@
  "Apple": {
   "fetched": 188,
   "kept": 29,
-  "seconds": 6.0,
+  "seconds": 6.1,
   "status": "ok"
  },
  "Bloomberg": {
-  "fetched": 151,
+  "fetched": 149,
   "kept": 0,
-  "seconds": 22.9,
+  "seconds": 24.6,
   "status": "ok"
  },
  "Citadel": {
@@ -38,7 +38,7 @@
   "status": "not_covered"
  },
  "Cloudflare": {
-  "fetched": 543,
+  "fetched": 544,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
@@ -46,7 +46,7 @@
  "Coinbase": {
   "fetched": 215,
   "kept": 0,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "D. E. Shaw": {
@@ -62,11 +62,11 @@
  "Da Vinci": {
   "fetched": 22,
   "kept": 1,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Databricks": {
-  "fetched": 724,
+  "fetched": 723,
   "kept": 4,
   "seconds": 0.1,
   "status": "ok"
@@ -80,13 +80,13 @@
  "Figma": {
   "fetched": 152,
   "kept": 1,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Flow Traders": {
   "fetched": 42,
   "kept": 0,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "G-Research": {
@@ -96,37 +96,37 @@
  "GSA Capital": {
   "fetched": 10,
   "kept": 1,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Google": {
   "fetched": 40,
   "kept": 1,
-  "seconds": 1.3,
+  "seconds": 1.4,
   "status": "ok"
  },
  "Hudson River Trading": {
   "fetched": 80,
   "kept": 3,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "IMC": {
-  "fetched": 141,
+  "fetched": 140,
   "kept": 2,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Jane Street": {
   "fetched": 212,
   "kept": 11,
-  "seconds": 0.2,
+  "seconds": 0.4,
   "status": "ok"
  },
  "Jump Trading": {
   "fetched": 57,
   "kept": 2,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Marshall Wace": {
@@ -138,21 +138,21 @@
   "status": "not_covered"
  },
  "Meta": {
-  "fetched": 587,
+  "fetched": 586,
   "kept": 19,
-  "seconds": 1.8,
+  "seconds": 1.4,
   "status": "ok"
  },
  "Microsoft": {
-  "fetched": 137,
+  "fetched": 139,
   "kept": 10,
-  "seconds": 25.7,
+  "seconds": 21.0,
   "status": "ok"
  },
  "Millennium": {
-  "fetched": 260,
+  "fetched": 259,
   "kept": 0,
-  "seconds": 23.0,
+  "seconds": 19.7,
   "status": "ok"
  },
  "NVIDIA": {
@@ -162,25 +162,25 @@
  "Netflix": {
   "fetched": 7,
   "kept": 0,
-  "seconds": 5.1,
+  "seconds": 0.4,
   "status": "ok"
  },
  "OpenAI": {
   "fetched": 885,
   "kept": 0,
-  "seconds": 0.3,
+  "seconds": 0.4,
   "status": "ok"
  },
  "Optiver": {
   "fetched": 133,
   "kept": 2,
-  "seconds": 5.3,
+  "seconds": 6.3,
   "status": "ok"
  },
  "Palantir": {
   "fetched": 315,
   "kept": 6,
-  "seconds": 1.0,
+  "seconds": 0.7,
   "status": "ok"
  },
  "Perplexity AI": {
@@ -192,17 +192,17 @@
  "Qube Research & Technologies": {
   "fetched": 205,
   "kept": 7,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "SIG": {
-  "error": "GET https://careers.sig.com/api/jobs failed after 3 tries: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7f65ddeb8ce0>, 'Connectio",
+  "error": "GET https://careers.sig.com/api/jobs failed after 3 tries: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7f05d2e9c7a0>, 'Connectio",
   "status": "failed"
  },
  "Scale AI": {
-  "fetched": 147,
+  "fetched": 146,
   "kept": 0,
-  "seconds": 0.2,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Snowflake": {
@@ -214,17 +214,17 @@
  "Spotify": {
   "fetched": 0,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Squarepoint Capital": {
   "fetched": 84,
   "kept": 2,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Stripe": {
-  "fetched": 726,
+  "fetched": 725,
   "kept": 3,
   "seconds": 0.1,
   "status": "ok"
@@ -240,7 +240,7 @@
  "Tower Research Capital": {
   "fetched": 89,
   "kept": 1,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Two Sigma": {
@@ -252,7 +252,7 @@
   "status": "not_covered"
  },
  "Waymo": {
-  "fetched": 305,
+  "fetched": 304,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
@@ -260,7 +260,7 @@
  "XTX Markets": {
   "fetched": 9,
   "kept": 0,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  }
 }
