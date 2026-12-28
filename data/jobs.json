@@ -5590,11 +5590,12 @@
    "url": "https://www.metacareers.com/jobs/994737396214791"
   },
   "microsoft:1970393556998782": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Brussels"
    ],
+   "closed": "2026-12-28",
    "code": "J142",
    "company": "Microsoft",
    "countries": [
@@ -8376,5 +8377,5 @@
   }
  },
  "next_code": 300,
- "updated_at": "2026-12-28T12:28:47Z"
+ "updated_at": "2026-12-28T23:03:16Z"
 }

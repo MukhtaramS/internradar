@@ -6,13 +6,13 @@
   "status": "ok"
  },
  "Amazon": {
-  "fetched": 851,
+  "fetched": 850,
   "kept": 40,
-  "seconds": 12.1,
+  "seconds": 12.2,
   "status": "ok"
  },
  "Anthropic": {
-  "fetched": 737,
+  "fetched": 738,
   "kept": 0,
   "seconds": 0.2,
   "status": "ok"
@@ -24,9 +24,9 @@
   "status": "ok"
  },
  "Bloomberg": {
-  "fetched": 152,
+  "fetched": 153,
   "kept": 0,
-  "seconds": 23.2,
+  "seconds": 25.1,
   "status": "ok"
  },
  "Citadel": {
@@ -38,15 +38,15 @@
   "status": "not_covered"
  },
  "Cloudflare": {
-  "fetched": 540,
+  "fetched": 536,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
  },
  "Coinbase": {
-  "fetched": 214,
+  "fetched": 213,
   "kept": 0,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "D. E. Shaw": {
@@ -54,7 +54,7 @@
   "status": "not_covered"
  },
  "DRW": {
-  "fetched": 138,
+  "fetched": 137,
   "kept": 4,
   "seconds": 0.1,
   "status": "ok"
@@ -66,7 +66,7 @@
   "status": "ok"
  },
  "Databricks": {
-  "fetched": 716,
+  "fetched": 701,
   "kept": 4,
   "seconds": 0.1,
   "status": "ok"
@@ -80,13 +80,13 @@
  "Figma": {
   "fetched": 152,
   "kept": 1,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Flow Traders": {
   "fetched": 42,
   "kept": 0,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "G-Research": {
@@ -106,7 +106,7 @@
   "status": "ok"
  },
  "Hudson River Trading": {
-  "fetched": 80,
+  "fetched": 76,
   "kept": 3,
   "seconds": 0.0,
   "status": "ok"
@@ -114,17 +114,17 @@
  "IMC": {
   "fetched": 139,
   "kept": 2,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Jane Street": {
   "fetched": 212,
   "kept": 11,
-  "seconds": 0.1,
+  "seconds": 0.5,
   "status": "ok"
  },
  "Jump Trading": {
-  "fetched": 57,
+  "fetched": 56,
   "kept": 2,
   "seconds": 0.0,
   "status": "ok"
@@ -138,49 +138,49 @@
   "status": "not_covered"
  },
  "Meta": {
-  "fetched": 571,
+  "fetched": 576,
   "kept": 19,
-  "seconds": 1.9,
+  "seconds": 1.6,
   "status": "ok"
  },
  "Microsoft": {
   "fetched": 136,
-  "kept": 10,
-  "seconds": 22.1,
+  "kept": 9,
+  "seconds": 24.1,
   "status": "ok"
  },
  "Millennium": {
   "fetched": 262,
   "kept": 0,
-  "seconds": 23.9,
+  "seconds": 18.4,
   "status": "ok"
  },
  "NVIDIA": {
-  "error": "GET https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226 failed after 3 tries: HTTP 429",
+  "error": "POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs failed after 3 tries: HTTP 429",
   "status": "failed"
  },
  "Netflix": {
   "fetched": 7,
   "kept": 0,
-  "seconds": 0.6,
+  "seconds": 0.3,
   "status": "ok"
  },
  "OpenAI": {
-  "fetched": 877,
+  "fetched": 874,
   "kept": 0,
-  "seconds": 0.3,
+  "seconds": 0.4,
   "status": "ok"
  },
  "Optiver": {
   "fetched": 131,
   "kept": 2,
-  "seconds": 5.3,
+  "seconds": 6.1,
   "status": "ok"
  },
  "Palantir": {
   "fetched": 315,
   "kept": 6,
-  "seconds": 1.2,
+  "seconds": 0.3,
   "status": "ok"
  },
  "Perplexity AI": {
@@ -192,29 +192,29 @@
  "Qube Research & Technologies": {
   "fetched": 204,
   "kept": 7,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "SIG": {
-  "error": "GET https://careers.sig.com/api/jobs failed after 3 tries: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7f20e164e720>, 'Connectio",
+  "error": "GET https://careers.sig.com/api/jobs failed after 3 tries: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7f79ffaa14c0>, 'Connectio",
   "status": "failed"
  },
  "Scale AI": {
   "fetched": 151,
   "kept": 0,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Snowflake": {
   "fetched": 11,
   "kept": 4,
-  "seconds": 0.5,
+  "seconds": 0.4,
   "status": "ok"
  },
  "Spotify": {
   "fetched": 0,
   "kept": 0,
-  "seconds": 0.4,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Squarepoint Capital": {
@@ -252,7 +252,7 @@
   "status": "not_covered"
  },
  "Waymo": {
-  "fetched": 302,
+  "fetched": 296,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
