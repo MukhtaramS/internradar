@@ -1236,11 +1236,12 @@
    "url": "https://www.amazon.jobs/en/jobs/10623039/hardware-development-intern-rivr"
   },
   "amazon:10623064": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Zurich"
    ],
+   "closed": "2026-12-29",
    "code": "J272",
    "company": "Amazon",
    "countries": [
@@ -8377,5 +8378,5 @@
   }
  },
  "next_code": 300,
- "updated_at": "2026-12-29T14:01:57Z"
+ "updated_at": "2026-12-29T21:37:06Z"
 }
