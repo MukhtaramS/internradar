@@ -1,6 +1,6 @@
 {
  "Airbnb": {
-  "fetched": 196,
+  "fetched": 197,
   "kept": 0,
   "seconds": 0.1,
   "status": "ok"
@@ -8,11 +8,11 @@
  "Amazon": {
   "fetched": 852,
   "kept": 39,
-  "seconds": 13.2,
+  "seconds": 13.6,
   "status": "ok"
  },
  "Anthropic": {
-  "fetched": 737,
+  "fetched": 735,
   "kept": 0,
   "seconds": 0.3,
   "status": "ok"
@@ -20,13 +20,13 @@
  "Apple": {
   "fetched": 186,
   "kept": 29,
-  "seconds": 5.9,
+  "seconds": 6.2,
   "status": "ok"
  },
  "Bloomberg": {
-  "fetched": 149,
+  "fetched": 150,
   "kept": 0,
-  "seconds": 25.2,
+  "seconds": 24.6,
   "status": "ok"
  },
  "Citadel": {
@@ -56,17 +56,17 @@
  "DRW": {
   "fetched": 138,
   "kept": 4,
-  "seconds": 0.2,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Da Vinci": {
   "fetched": 21,
   "kept": 1,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Databricks": {
-  "fetched": 686,
+  "fetched": 685,
   "kept": 4,
   "seconds": 0.1,
   "status": "ok"
@@ -80,13 +80,13 @@
  "Figma": {
   "fetched": 152,
   "kept": 1,
-  "seconds": 0.1,
+  "seconds": 0.2,
   "status": "ok"
  },
  "Flow Traders": {
   "fetched": 42,
   "kept": 0,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "G-Research": {
@@ -96,7 +96,7 @@
  "GSA Capital": {
   "fetched": 10,
   "kept": 1,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Google": {
@@ -108,7 +108,7 @@
  "Hudson River Trading": {
   "fetched": 76,
   "kept": 3,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "IMC": {
@@ -120,13 +120,13 @@
  "Jane Street": {
   "fetched": 212,
   "kept": 11,
-  "seconds": 0.5,
+  "seconds": 0.4,
   "status": "ok"
  },
  "Jump Trading": {
   "fetched": 58,
   "kept": 2,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Marshall Wace": {
@@ -138,35 +138,35 @@
   "status": "not_covered"
  },
  "Meta": {
-  "fetched": 575,
+  "fetched": 576,
   "kept": 19,
-  "seconds": 1.5,
+  "seconds": 2.1,
   "status": "ok"
  },
  "Microsoft": {
-  "fetched": 137,
+  "fetched": 136,
   "kept": 9,
-  "seconds": 24.5,
+  "seconds": 21.5,
   "status": "ok"
  },
  "Millennium": {
   "fetched": 268,
   "kept": 0,
-  "seconds": 18.2,
+  "seconds": 19.6,
   "status": "ok"
  },
  "NVIDIA": {
-  "error": "POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs failed after 3 tries: HTTP 429",
+  "error": "GET https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Intern--Robotics---Summer-2027_JR2025647 failed after 3 tries: HTTP 429",
   "status": "failed"
  },
  "Netflix": {
   "fetched": 7,
   "kept": 0,
-  "seconds": 4.4,
+  "seconds": 0.3,
   "status": "ok"
  },
  "OpenAI": {
-  "fetched": 874,
+  "fetched": 875,
   "kept": 0,
   "seconds": 0.5,
   "status": "ok"
@@ -174,13 +174,13 @@
  "Optiver": {
   "fetched": 131,
   "kept": 2,
-  "seconds": 5.9,
+  "seconds": 6.2,
   "status": "ok"
  },
  "Palantir": {
   "fetched": 315,
   "kept": 6,
-  "seconds": 0.5,
+  "seconds": 0.4,
   "status": "ok"
  },
  "Perplexity AI": {
@@ -196,25 +196,25 @@
   "status": "ok"
  },
  "SIG": {
-  "error": "GET https://careers.sig.com/api/jobs failed after 3 tries: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7f3df1c0b830>, 'Connectio",
+  "error": "GET https://careers.sig.com/api/jobs failed after 3 tries: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7f2f748f6ab0>, 'Connectio",
   "status": "failed"
  },
  "Scale AI": {
   "fetched": 151,
   "kept": 0,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Snowflake": {
   "fetched": 11,
   "kept": 4,
-  "seconds": 0.3,
+  "seconds": 0.4,
   "status": "ok"
  },
  "Spotify": {
   "fetched": 0,
   "kept": 0,
-  "seconds": 1.5,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Squarepoint Capital": {
@@ -226,7 +226,7 @@
  "Stripe": {
   "fetched": 720,
   "kept": 3,
-  "seconds": 0.1,
+  "seconds": 0.2,
   "status": "ok"
  },
  "Tesla": {
@@ -240,7 +240,7 @@
  "Tower Research Capital": {
   "fetched": 87,
   "kept": 1,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Two Sigma": {
@@ -260,7 +260,7 @@
  "XTX Markets": {
   "fetched": 9,
   "kept": 0,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "status": "ok"
  }
 }
