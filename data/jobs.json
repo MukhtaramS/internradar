@@ -2038,11 +2038,12 @@
    "url": "https://jobs.apple.com/en-us/details/200689695/ai-ml-internship-self-improving-ai-agents-for-cybersecurity-sear"
   },
   "apple:200689711": {
-   "active": true,
+   "active": false,
    "category": "faang",
    "cities": [
     "Munich"
    ],
+   "closed": "2026-12-31",
    "code": "J52",
    "company": "Apple",
    "countries": [
@@ -8378,5 +8379,5 @@
   }
  },
  "next_code": 300,
- "updated_at": "2026-12-31T00:05:45Z"
+ "updated_at": "2026-12-31T07:21:30Z"
 }
