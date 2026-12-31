@@ -2,17 +2,17 @@
  "Airbnb": {
   "fetched": 197,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Amazon": {
   "fetched": 858,
   "kept": 39,
-  "seconds": 14.6,
+  "seconds": 14.0,
   "status": "ok"
  },
  "Anthropic": {
-  "fetched": 735,
+  "fetched": 736,
   "kept": 0,
   "seconds": 0.2,
   "status": "ok"
@@ -20,13 +20,13 @@
  "Apple": {
   "fetched": 184,
   "kept": 29,
-  "seconds": 6.1,
+  "seconds": 5.9,
   "status": "ok"
  },
  "Bloomberg": {
   "fetched": 151,
   "kept": 0,
-  "seconds": 25.4,
+  "seconds": 23.4,
   "status": "ok"
  },
  "Citadel": {
@@ -46,7 +46,7 @@
  "Coinbase": {
   "fetched": 211,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "D. E. Shaw": {
@@ -54,9 +54,9 @@
   "status": "not_covered"
  },
  "DRW": {
-  "fetched": 138,
+  "fetched": 139,
   "kept": 4,
-  "seconds": 0.2,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Da Vinci": {
@@ -80,7 +80,7 @@
  "Figma": {
   "fetched": 152,
   "kept": 1,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Flow Traders": {
@@ -96,13 +96,13 @@
  "GSA Capital": {
   "fetched": 10,
   "kept": 1,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Google": {
   "fetched": 38,
   "kept": 1,
-  "seconds": 1.4,
+  "seconds": 1.2,
   "status": "ok"
  },
  "Hudson River Trading": {
@@ -114,13 +114,13 @@
  "IMC": {
   "fetched": 141,
   "kept": 2,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Jane Street": {
   "fetched": 213,
   "kept": 11,
-  "seconds": 0.4,
+  "seconds": 0.1,
   "status": "ok"
  },
  "Jump Trading": {
@@ -138,21 +138,21 @@
   "status": "not_covered"
  },
  "Meta": {
-  "fetched": 571,
+  "fetched": 569,
   "kept": 19,
-  "seconds": 1.4,
+  "seconds": 1.6,
   "status": "ok"
  },
  "Microsoft": {
-  "fetched": 139,
+  "fetched": 138,
   "kept": 9,
-  "seconds": 20.4,
+  "seconds": 21.8,
   "status": "ok"
  },
  "Millennium": {
-  "fetched": 265,
+  "fetched": 264,
   "kept": 0,
-  "seconds": 20.4,
+  "seconds": 21.0,
   "status": "ok"
  },
  "NVIDIA": {
@@ -162,7 +162,7 @@
  "Netflix": {
   "fetched": 7,
   "kept": 0,
-  "seconds": 0.2,
+  "seconds": 4.5,
   "status": "ok"
  },
  "OpenAI": {
@@ -174,17 +174,17 @@
  "Optiver": {
   "fetched": 131,
   "kept": 2,
-  "seconds": 5.7,
+  "seconds": 5.3,
   "status": "ok"
  },
  "Palantir": {
   "fetched": 315,
   "kept": 6,
-  "seconds": 28.0,
+  "seconds": 0.8,
   "status": "ok"
  },
  "Perplexity AI": {
-  "fetched": 152,
+  "fetched": 155,
   "kept": 3,
   "seconds": 0.1,
   "status": "ok"
@@ -192,17 +192,17 @@
  "Qube Research & Technologies": {
   "fetched": 205,
   "kept": 7,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "SIG": {
-  "error": "GET https://careers.sig.com/api/jobs failed after 3 tries: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7fa7224807a0>, 'Connectio",
+  "error": "GET https://careers.sig.com/api/jobs failed after 3 tries: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.sig.com', port=443) at 0x7fc16a4b5250>, 'Connectio",
   "status": "failed"
  },
  "Scale AI": {
   "fetched": 152,
   "kept": 0,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "status": "ok"
  },
  "Snowflake": {
