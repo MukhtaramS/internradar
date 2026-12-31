@@ -2863,12 +2863,11 @@
    "url": "https://jobs.apple.com/en-us/details/200695453/internship-software-development-engineer"
   },
   "apple:200695667": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "Dublin"
    ],
-   "closed": "2026-11-27",
    "code": "J236",
    "company": "Apple",
    "countries": [
@@ -2878,11 +2877,11 @@
    "europe_wide": false,
    "first_seen": "2026-11-18",
    "kind": "Internship",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-12-31",
    "locations": [
     "Dublin, Ireland"
    ],
-   "posted": "2026-11-25",
+   "posted": "2026-12-31",
    "remote": false,
    "role": "Software",
    "season": null,
@@ -8379,5 +8378,5 @@
   }
  },
  "next_code": 300,
- "updated_at": "2026-12-31T07:21:30Z"
+ "updated_at": "2026-12-31T15:49:06Z"
 }
