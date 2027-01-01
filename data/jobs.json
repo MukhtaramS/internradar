@@ -4771,12 +4771,11 @@
    "url": "https://www.jumptrading.com/hr/job?gh_jid=8059384"
   },
   "meta:1050177734644029": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "Paris"
    ],
-   "closed": "2027-01-01",
    "code": "J121",
    "company": "Meta",
    "countries": [
@@ -4788,7 +4787,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "locations": [
     "Paris, France"
    ],
@@ -4801,13 +4800,12 @@
    "url": "https://www.metacareers.com/jobs/1050177734644029"
   },
   "meta:1122232790428355": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "London",
     "Zurich"
    ],
-   "closed": "2027-01-01",
    "code": "J242",
    "company": "Meta",
    "countries": [
@@ -4820,7 +4818,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-20",
    "kind": "Internship",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "locations": [
     "London, UK",
     "Zurich, Switzerland"
@@ -4864,13 +4862,12 @@
    "url": "https://www.metacareers.com/jobs/1126525590244595"
   },
   "meta:1139996808441103": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "London",
     "Zurich"
    ],
-   "closed": "2027-01-01",
    "code": "J123",
    "company": "Meta",
    "countries": [
@@ -4883,7 +4880,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "locations": [
     "London, UK",
     "Zurich, Switzerland"
@@ -4897,12 +4894,11 @@
    "url": "https://www.metacareers.com/jobs/1139996808441103"
   },
   "meta:1165781989214784": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "Zurich"
    ],
-   "closed": "2027-01-01",
    "code": "J124",
    "company": "Meta",
    "countries": [
@@ -4914,7 +4910,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "locations": [
     "Zurich, Switzerland"
    ],
@@ -4956,12 +4952,11 @@
    "url": "https://www.metacareers.com/jobs/1296888565955935"
   },
   "meta:1382697917119311": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "Cambridge"
    ],
-   "closed": "2027-01-01",
    "code": "J227",
    "company": "Meta",
    "countries": [
@@ -4973,7 +4968,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-12",
    "kind": "Internship",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "locations": [
     "Cambridge, UK"
    ],
@@ -5247,12 +5242,11 @@
    "url": "https://www.metacareers.com/jobs/1775227420261809"
   },
   "meta:1811645993254851": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "London"
    ],
-   "closed": "2027-01-01",
    "code": "J132",
    "company": "Meta",
    "countries": [
@@ -5264,7 +5258,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "locations": [
     "London, UK"
    ],
@@ -5277,12 +5271,11 @@
    "url": "https://www.metacareers.com/jobs/1811645993254851"
   },
   "meta:1847186939636437": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "London"
    ],
-   "closed": "2027-01-01",
    "code": "J133",
    "company": "Meta",
    "countries": [
@@ -5294,7 +5287,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "locations": [
     "London, UK"
    ],
@@ -5307,12 +5300,11 @@
    "url": "https://www.metacareers.com/jobs/1847186939636437"
   },
   "meta:1886039392386822": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "Paris"
    ],
-   "closed": "2027-01-01",
    "code": "J134",
    "company": "Meta",
    "countries": [
@@ -5324,7 +5316,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "locations": [
     "Paris, France"
    ],
@@ -5337,12 +5329,11 @@
    "url": "https://www.metacareers.com/jobs/1886039392386822"
   },
   "meta:1886852912490515": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "Zurich"
    ],
-   "closed": "2027-01-01",
    "code": "J135",
    "company": "Meta",
    "countries": [
@@ -5354,7 +5345,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "locations": [
     "Zurich, Switzerland"
    ],
@@ -5367,13 +5358,12 @@
    "url": "https://www.metacareers.com/jobs/1886852912490515"
   },
   "meta:2082008865811696": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "London",
     "Zurich"
    ],
-   "closed": "2027-01-01",
    "code": "J136",
    "company": "Meta",
    "countries": [
@@ -5386,7 +5376,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "locations": [
     "London, UK",
     "Zurich, Switzerland"
@@ -5400,12 +5390,11 @@
    "url": "https://www.metacareers.com/jobs/2082008865811696"
   },
   "meta:2281070982817094": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "London"
    ],
-   "closed": "2027-01-01",
    "code": "J137",
    "company": "Meta",
    "countries": [
@@ -5417,7 +5406,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "locations": [
     "London, UK"
    ],
@@ -5430,12 +5419,11 @@
    "url": "https://www.metacareers.com/jobs/2281070982817094"
   },
   "meta:2288012098648243": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "Cambridge"
    ],
-   "closed": "2027-01-01",
    "code": "J138",
    "company": "Meta",
    "countries": [
@@ -5447,7 +5435,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "locations": [
     "Cambridge, UK"
    ],
@@ -5460,12 +5448,11 @@
    "url": "https://www.metacareers.com/jobs/2288012098648243"
   },
   "meta:2381366716034460": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "Paris"
    ],
-   "closed": "2027-01-01",
    "code": "J262",
    "company": "Meta",
    "countries": [
@@ -5477,7 +5464,7 @@
    "europe_wide": false,
    "first_seen": "2026-12-02",
    "kind": "Internship",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "locations": [
     "Paris, France"
    ],
@@ -5490,12 +5477,11 @@
    "url": "https://www.metacareers.com/jobs/2381366716034460"
   },
   "meta:2700681457060166": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "London"
    ],
-   "closed": "2027-01-01",
    "code": "J297",
    "company": "Meta",
    "countries": [
@@ -5507,7 +5493,7 @@
    "europe_wide": false,
    "first_seen": "2026-12-18",
    "kind": "Internship",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "locations": [
     "London, UK"
    ],
@@ -5549,12 +5535,11 @@
    "url": "https://www.metacareers.com/jobs/848358355026771"
   },
   "meta:969100159096154": {
-   "active": false,
+   "active": true,
    "category": "faang",
    "cities": [
     "Paris"
    ],
-   "closed": "2027-01-01",
    "code": "J140",
    "company": "Meta",
    "countries": [
@@ -5566,7 +5551,7 @@
    "europe_wide": false,
    "first_seen": "2026-11-07",
    "kind": "Internship",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "locations": [
     "Paris, France"
    ],
@@ -8393,5 +8378,5 @@
   }
  },
  "next_code": 300,
- "updated_at": "2027-01-01T03:17:49Z"
+ "updated_at": "2027-01-01T11:54:27Z"
 }
